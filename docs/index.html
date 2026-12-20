@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src https://avatars.githubusercontent.com https://raw.githubusercontent.com https://user-images.githubusercontent.com https://github.com https://github-production-user-asset-6210df.s3.amazonaws.com data:; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'">
+<title>Awesome Telegram Mods</title>
+<meta name="description" content="Telegram clients, mods, plugins, themes and userbots, filtered by what they do.">
+<meta property="og:title" content="Awesome Telegram Mods">
+<meta property="og:description" content="Telegram clients, mods, plugins, themes and userbots, filtered by what they do.">
+<meta property="og:image" content="https://mak74ik.github.io/awesome-telegram-mods/screenshot-en.png">
+<meta property="og:url" content="https://mak74ik.github.io/awesome-telegram-mods/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#121211">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Onest:wght@400;600;700&display=swap">
+<style>
+/* Spacing follows an 8px grid, 4px for small parts. Blue is for the active tab, the main button, focus and card corners. */
+:root{--bg:#121211;--card:#1a1a18;--field:#22221f;--line:#2c2c28;--ink:#eceae4;--dim:#a3a29a;--acc:#2ea6de;--ok:#23a55a;--warn:#f0b232;--bad:#f23f43;--snap:cubic-bezier(.22,1,.36,1);
+--mono:"JetBrains Mono",Consolas,monospace;color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px) 0 0/24px 24px var(--bg);color:var(--ink);font:400 15px/24px Onest,Inter,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body::after{content:"";position:fixed;inset:0;z-index:9;pointer-events:none;opacity:.035;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E")}
+button,input,select{font:inherit;color:inherit;border-radius:2px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1200px;margin:auto;padding:48px 32px 64px}
+header{display:flex;justify-content:space-between;gap:24px;align-items:start}
+h1{font-size:36px;font-weight:700;line-height:1.2;letter-spacing:-.02em;margin:0 0 8px;text-wrap:balance}
+header p{margin:0;color:var(--dim);max-width:65ch}
+/* Technical text: counters, tags, metadata */
+.n,.tag,.meta,.status,#date,.links,.split,dialog div{font-family:var(--mono);font-size:12px;line-height:16px;text-transform:uppercase;letter-spacing:.08em;font-variant-numeric:tabular-nums}
+.links{display:flex;flex-wrap:wrap;gap:8px;white-space:nowrap}
+.links b{display:inline-flex;align-items:center;height:40px;padding:0 16px;font-weight:400;background:var(--ink);color:var(--bg);border-radius:2px 0 0 2px}
+.links nav{display:flex}
+.links nav a{border-left:0;border-radius:0 2px 2px 0}
+.links a,.links button,.chips button{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:2px;cursor:pointer;text-decoration:none;color:var(--ink)}
+.links a,.links button{height:40px;padding:0 16px}
+.links button,dialog button{text-transform:inherit;letter-spacing:inherit}
+.links a,button{transition:background-color .08s ease,color .08s ease,border-color .08s ease}
+.controls{margin:40px 0 32px;padding-bottom:32px;border-bottom:1px solid var(--line)}
+/* Segmented controls: .ind is the block that jumps to the active button */
+.seg{position:relative;isolation:isolate;display:inline-flex;flex-wrap:wrap;max-width:100%;background:var(--card);border:1px solid var(--line);border-radius:2px}
+.seg button{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;background:none;border:0;cursor:pointer}
+.seg [aria-pressed=true]{color:var(--bg)}
+.ind{position:absolute;z-index:-1;left:0;top:0;background:var(--ink);border-radius:2px;transform-origin:0 0;pointer-events:none}
+.tabs{margin-bottom:24px}
+.tabs button{height:48px;padding:0 24px;font-weight:600}
+.tabs .ind{background:var(--acc)}
+.n{font-weight:400;color:var(--dim)}
+.bar{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-bottom:16px}
+.bar input[type=search]{flex:1 1 240px;min-width:0}
+.bar select{max-width:100%}
+.bar input[type=search],.bar select{height:40px;padding:0 16px;background:var(--field);border:1px solid var(--line)}
+.bar input::placeholder{color:var(--dim);opacity:1}
+.bar label{display:flex;gap:8px;align-items:center;cursor:pointer}
+.bar input[type=checkbox]{accent-color:var(--acc);width:16px;height:16px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{height:32px;padding:0 12px;font-size:14px;color:var(--dim);background:none;border-color:transparent}
+.chips [aria-pressed=true]{background:var(--field);border-color:var(--ink);color:var(--ink)}
+[aria-pressed=true] .n{color:inherit}
+.status{color:var(--dim);margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:24px;list-style:none;padding:0;margin:0}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:2px;box-shadow:inset 0 1px 0 0 rgba(255,255,255,.08);display:flex;flex-direction:column}
+/* Four corner brackets: each is one horizontal and one vertical 8x2px strip */
+.card::before{content:"";position:absolute;inset:-1px;z-index:1;pointer-events:none;opacity:0;transition:opacity .16s ease;--c:linear-gradient(var(--acc),var(--acc));
+background:var(--c) 0 0/8px 2px,var(--c) 0 0/2px 8px,var(--c) 100% 0/8px 2px,var(--c) 100% 0/2px 8px,var(--c) 0 100%/8px 2px,var(--c) 0 100%/2px 8px,var(--c) 100% 100%/8px 2px,var(--c) 100% 100%/2px 8px;background-repeat:no-repeat}
+.card::before{z-index:3}
+.card:focus-within::before{opacity:1}
+/* The frame is always 16:9. Other shapes are shown whole over a blurred copy of themselves. */
+.media{position:relative;z-index:2;flex:none;display:block;width:100%;aspect-ratio:16/9;overflow:hidden;padding:0;background:var(--field);border:0;border-bottom:1px solid var(--line);border-radius:0;cursor:zoom-in}
+.media:focus-visible{outline-offset:-2px}
+.media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:1}
+.media.wide img{object-fit:cover}
+.media .fill{z-index:0;object-fit:cover;filter:blur(14px) brightness(.45);transform:scale(1.1)}
+.split{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;padding:12px 16px;border:1px dashed var(--line);color:var(--dim)}
+button.tag,a.tag{position:relative;z-index:2;border:0;cursor:pointer;color:var(--ink);text-decoration:none}
+button.tag{cursor:zoom-in}
+dialog{width:min(1200px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 32px);padding:0;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:2px;overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:rgba(18,18,17,.88)}
+dialog div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px 8px 8px 16px;border-bottom:1px solid var(--line)}
+dialog button{height:40px;padding:0 16px;background:var(--field);border:1px solid var(--line);cursor:pointer}
+dialog img{display:block;min-height:0;width:100%;max-height:calc(100dvh - 92px);object-fit:contain;background:var(--bg)}
+.body{padding:24px;display:flex;flex-direction:column;flex:1;min-width:0}
+.card h2{font-size:19px;line-height:24px;font-weight:600;letter-spacing:-.01em;margin:0 0 8px;overflow-wrap:anywhere}
+.card h2 a{color:inherit;text-decoration:none}
+.card h2 a::after{content:"";position:absolute;inset:0}
+.card h2 a:focus-visible{outline:0}
+.card h2 a:focus-visible::after{outline:2px solid var(--acc);outline-offset:2px}
+.desc{margin:0;max-width:65ch;color:var(--dim);overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.desc.full{display:block}
+.foot{margin-top:auto;padding-top:20px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:12px}
+.get{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.get a{display:inline-flex;align-items:center;height:32px;padding:0 12px;border:1px solid var(--line);border-radius:2px;background:var(--field);color:var(--ink);text-decoration:none;font-size:14px;line-height:16px;transition:background-color .08s ease,color .08s ease,border-color .08s ease}
+.top{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.card .top h2{margin:0;min-width:0}
+.logo{flex:none;width:40px;height:40px;border-radius:2px;background:var(--field);object-fit:cover;display:grid;place-items:center;font-weight:600;color:var(--dim)}
+.tag{background:rgba(236,234,228,.06);color:var(--dim);border-radius:2px;padding:4px 8px;font-size:11px}
+.tag.note{background:none;box-shadow:inset 0 0 0 1px var(--line)}
+.tag.risk{background:rgba(240,178,50,.1);color:var(--warn)}
+.tag.bad{background:rgba(242,63,67,.14);color:#ff7a7d}
+/* Always one line, so tags line up across a row; a long author name is cut */
+.meta{display:flex;margin:0;font-size:11px;color:var(--dim);white-space:nowrap}
+.meta span{flex:none}
+.meta span:first-child{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.meta span+span::before{content:"·";margin:0 8px}
+.more{display:block;margin:32px auto 0;height:48px;padding:0 32px;background:var(--acc);color:var(--bg);border:1px solid var(--acc);cursor:pointer;font-weight:600}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+footer p{margin:0 0 8px;max-width:65ch}
+@media(hover:hover){
+.links a:hover,.links button:hover,.seg button:hover,.chips button:hover,.more:hover,button.tag:hover,a.tag:hover,.get a:hover,dialog button:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+button:hover .n{color:inherit}
+.card:hover::before{opacity:1}
+}
+@media(max-width:600px){.wrap{padding:24px 16px 48px}header{flex-direction:column}h1{font-size:28px}.controls{margin-top:32px}.seg{display:flex}.seg button{flex:1 1 auto;padding:0 12px}}
+@media(prefers-reduced-motion:reduce){*,::before,::after{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div><h1>Awesome Telegram Mods</h1><p data-t="intro"></p></div>
+<div class="links"><nav data-l="sites"><b aria-current="page">Telegram</b><a href="https://mak74ik.github.io/awesome-discord-mods/">Discord</a></nav><a id="repo" hidden>GitHub</a><button id="lang" type="button"></button></div></header>
+<main>
+<div class="controls">
+<div class="seg tabs" id="tabs"></div>
+<div class="bar">
+<input type="search" id="q">
+<div class="seg" id="sort" role="group"></div>
+</div>
+<div class="bar">
+<select id="mod"></select><select id="base"></select><select id="code"></select><select id="get"></select>
+<label><input type="checkbox" id="alive"><span data-t="alive"></span></label>
+<label><input type="checkbox" id="safe"><span data-t="safe"></span></label>
+</div>
+<div class="chips" id="chips"></div>
+</div>
+<p class="status" id="status" role="status"></p>
+<ul class="grid" id="grid"></ul>
+<button class="more" id="more" type="button" data-t="more" hidden></button>
+</main>
+<footer><p data-t="foot"></p><p id="date"></p></footer>
+</div>
+<dialog id="zoom"><div><span id="zoomName"></span><button type="button" id="zoomClose"></button></div><img id="zoomImg" alt=""></dialog>
+<script>
+const T={"en":{"intro":"Telegram clients, mods, plugins, themes and userbots. Pick what you want it to do and follow the link to its author.","safe":"Hide risky","more":"Show more","foot":"Unofficial clients get access to your whole Telegram account, and Telegram may limit accounts that break its rules. Being listed is not a security audit. Risky: ghost reading, saving deleted messages, bypassing copy protection, and all userbots. Not reviewed: a script added the project. This project is not affiliated with Telegram.","date":"Updated","search":"Search by name, author or description","searchL":"Search","modL":"Platform or mod","baseL":"Based on","codeL":"Source code","getL":"Where to download","sortL":"Sort by","sites":"Catalogs","found":"Found","none":"Nothing matches. Try removing a filter.","fail":"The catalog could not be loaded. Reload the page to try again.","alive":"Hide abandoned","archived":"Archived","stale":"Abandoned","staleL":"No updates for two years or more","autoTag":"Not reviewed","autoL":"Added by a script, nobody has looked at it yet","zoom":"Preview","close":"Close","noimg":"Without preview","risk":"Risky","riskL":"May break Telegram rules or upset other people","closed":"Closed source","closedL":"The code cannot be checked","alert":"Security report","minL":"Minimum app version","stars":"stars","likes":"reactions in the channel","subs":"subscribers","installs":"installs from Google Play","channel":"Channel","tabs":{"client":"Clients and mods","plugin":"Plugins","theme":"Themes","userbot":"Userbots"},"mods":{"":"Any mod","exteragram":"exteraGram","ayugram":"AyuGram","exteraless":"exteraless","tenseigram":"TenseiGram","ayudesktop":"AyuGram Desktop PLEngine"},"plat":{"":"Any platform","android":"Android","ios":"iOS","windows":"Windows","macos":"macOS","linux":"Linux","web":"Browser","other":"Other devices"},"base":{"":"Any base","android":"Telegram for Android","desktop":"Telegram Desktop","ios":"Telegram for iOS","macos":"Telegram for macOS","tgx":"Telegram X","web":"Telegram Web","own":"Written from scratch"},"code":{"":"Any code","open":"Open source","closed":"Closed source"},"get":{"":"Any download","github":"GitHub","play":"Google Play","appstore":"App Store","fdroid":"F-Droid","microsoft":"Microsoft Store","flathub":"Flathub","telegram":"Telegram channel"},"btn":{"bot":"Get in the bot","file":"Download file","site":"Website","open":"Open in browser"},"sorts":{"pop":"Popular","new":"Recent","az":"A–Z"},"f":{"":"All","official":"Official","ghost":"Ghost mode","deleted":"Deleted messages","restrict":"Protected content","plugins":"Plugins","noads":"Removes ads","translate":"Translator","proxy":"Proxy and VPN","accounts":"Many accounts","look":"Custom look","ai":"AI","foss":"No Google services","tool":"Modules and patches","terminal":"Terminal","tools":"Tools","appearance":"Appearance","chats":"Chats","media":"Media","integrations":"Integrations","fun":"Fun","privacy":"Privacy","libraries":"Libraries","other":"Other","dark":"Dark","light":"Light","maker":"Theme makers","userbot":"Userbots","modules":"Modules for userbots","channel":"Channels","old":"Archive","auto":"Found automatically"}},
+"ru":{"intro":"Клиенты, моды, плагины, темы и юзерботы для Telegram. Выберите, что вам нужно, и переходите по ссылке к автору.","safe":"Без рискованных","more":"Показать ещё","foot":"Неофициальный клиент получает доступ ко всему аккаунту, а за нарушение правил Telegram может ограничить аккаунт. Наличие в списке не означает проверку безопасности. «Рискованный»: чтение в режиме призрака, сохранение удалённых сообщений, обход защиты от копирования и все юзерботы. «Не проверен»: проект добавил скрипт. Каталог не связан с Telegram.","date":"Обновлено","search":"Название, автор или описание","searchL":"Поиск","modL":"Платформа или мод","baseL":"На чём основан","codeL":"Исходный код","getL":"Где скачать","sortL":"Сортировка","sites":"Каталоги","found":"Найдено","none":"Ничего не нашлось. Попробуйте убрать один из фильтров.","fail":"Не удалось загрузить каталог. Обновите страницу, чтобы попробовать ещё раз.","alive":"Без заброшенных","archived":"В архиве","stale":"Заброшен","staleL":"Не обновлялся два года или дольше","autoTag":"Не проверен","autoL":"Добавлен скриптом, вручную его ещё не смотрели","zoom":"Превью","close":"Закрыть","noimg":"Без превью","risk":"Рискованный","riskL":"Может нарушать правила Telegram или мешать другим","closed":"Закрытый код","closedL":"Код нельзя проверить","alert":"Отчёт о безопасности","minL":"Минимальная версия приложения","stars":"звёзд","likes":"реакций в канале","subs":"подписчиков","installs":"установок из Google Play","channel":"Канал","tabs":{"client":"Клиенты и моды","plugin":"Плагины","theme":"Темы","userbot":"Юзерботы"},"mods":{"":"Любой мод","exteragram":"exteraGram","ayugram":"AyuGram","exteraless":"exteraless","tenseigram":"TenseiGram","ayudesktop":"AyuGram Desktop PLEngine"},"plat":{"":"Любая платформа","android":"Android","ios":"iOS","windows":"Windows","macos":"macOS","linux":"Linux","web":"Браузер","other":"Другие устройства"},"base":{"":"Любая основа","android":"Telegram для Android","desktop":"Telegram Desktop","ios":"Telegram для iOS","macos":"Telegram для macOS","tgx":"Telegram X","web":"Telegram Web","own":"Написан с нуля"},"code":{"":"Любой код","open":"Открытый код","closed":"Закрытый код"},"get":{"":"Откуда угодно","github":"GitHub","play":"Google Play","appstore":"App Store","fdroid":"F-Droid","microsoft":"Microsoft Store","flathub":"Flathub","telegram":"Канал в Telegram"},"btn":{"bot":"Открыть в боте","file":"Скачать файл","site":"Сайт","open":"Открыть в браузере"},"sorts":{"pop":"Популярные","new":"Новые","az":"А–Я"},"f":{"":"Все","official":"Официальные","ghost":"Режим призрака","deleted":"Удалённые сообщения","restrict":"Защищённый контент","plugins":"Плагины","noads":"Убирает рекламу","translate":"Переводчик","proxy":"Прокси и VPN","accounts":"Много аккаунтов","look":"Настройка вида","ai":"ИИ","foss":"Без сервисов Google","tool":"Модули и патчи","terminal":"Для терминала","tools":"Инструменты","appearance":"Внешний вид","chats":"Чаты","media":"Медиа","integrations":"Интеграции","fun":"Развлечения","privacy":"Приватность","libraries":"Библиотеки","other":"Другое","dark":"Тёмные","light":"Светлые","maker":"Создание тем","userbot":"Юзерботы","modules":"Модули для юзерботов","channel":"Каналы","old":"Архив","auto":"Найдены автоматически"}}};
+const $=id=>document.getElementById(id),PAGE=48,h=new URLSearchParams(location.hash.slice(1));
+const s={tab:h.get("tab")||"client",f:h.get("f")||"",mod:h.get("mod")||"",base:h.get("base")||"",code:h.get("code")||"",get:h.get("get")||"",sort:h.get("sort")||"pop",q:h.get("q")||"",safe:h.get("safe")||"",alive:h.get("alive")||""};
+let lang=h.get("lang")||(navigator.language.startsWith("ru")?"ru":"en"),items=[],updated="",limit=PAGE;
+if(!T[lang])lang="en";
+if(!T.en.tabs[s.tab])s.tab="client";
+if(!T.en.sorts[s.sort])s.sort="pop";
+const tabOf=i=>({official:"client",tool:"client",modules:"userbot"})[i.kind]||i.kind;
+const facets=i=>[i.kind,...i.fn,i.channel&&"channel",i.terminal&&"terminal",i.old&&"old",i.auto&&"auto"];
+const fits=i=>s.tab==="plugin"?i.works:i.platforms;
+const code=i=>i.closed?"closed":"open";
+const about=i=>i.about?i.about[lang]:i.desc;
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+// Stars, reactions and subscribers cannot be compared, so each source is sorted on its own and the sources are mixed at even steps.
+function rank(list){
+  if(s.sort==="az")return list.sort((a,b)=>a.name.localeCompare(b.name));
+  if(s.sort==="new")return list.sort((a,b)=>(b.updated||"").localeCompare(a.updated||""));
+  const score=i=>i.stars??i.likes??i.subs??parseFloat(i.installs||0)*50,src=i=>i.source==="closed"?"github":i.source;  // 50M installs weigh as much as 2500 stars
+  const groups=["telegram","channel","github","packit"].map(x=>list.filter(i=>src(i)===x).sort((a,b)=>score(b)-score(a)));
+  return groups.flatMap(g=>g.map((i,k)=>[k/g.length,i])).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+}
+const still=matchMedia("(prefers-reduced-motion: reduce)"),SNAP="cubic-bezier(.22,1,.36,1)";
+// Segmented control. Buttons are kept between renders so the indicator has something to travel from.
+function segment(box,entries,active,pick){
+  let ind=box.querySelector(".ind");
+  if(!ind){ind=el("i","ind");box.append(ind);new ResizeObserver(()=>place(box,false)).observe(box)}
+  for(const [k,label,n] of entries){
+    let b=[...box.children].find(x=>x.dataset.key===k);
+    if(!b){b=el("button");b.type="button";b.dataset.key=k;b.onclick=()=>pick(k);box.append(b)}
+    b.replaceChildren(label);if(n!=null)b.append(el("span","n",n));
+    b.setAttribute("aria-pressed",k===active);
+  }
+  const moved=box.dataset.active&&box.dataset.active!==active;box.dataset.active=active;place(box,moved);
+}
+function place(box,moved){
+  const ind=box.querySelector(".ind"),b=box.querySelector("[aria-pressed=true]"),o=box.getBoundingClientRect(),r=b.getBoundingClientRect(),from=ind.pos;
+  const to={x:r.left-o.left-box.clientLeft,y:r.top-o.top-box.clientTop,w:r.width,h:r.height};
+  if(from&&!moved&&["x","y","w","h"].every(k=>Math.abs(from[k]-to[k])<.5))return;
+  const at=(x,y,sx)=>`translate(${x}px,${y}px) scaleX(${sx})`;
+  ind.pos=to;ind.style.width=to.w+"px";ind.style.height=to.h+"px";ind.style.transform=at(to.x,to.y,1);
+  ind.getAnimations().forEach(a=>a.cancel());
+  if(!moved||!from||still.matches)return;
+  const start=from.w/to.w,mid=Math.max(start,1)*1.3,center=(from.x+from.w/2+to.x+to.w/2)/2;
+  ind.animate([
+    {transform:at(from.x,from.y,start),filter:"blur(0)",opacity:1},
+    {transform:at(center-to.w*mid/2,(from.y+to.y)/2,mid),filter:"blur(4px)",opacity:.45,offset:.35},
+    {transform:at(to.x,to.y,1),filter:"blur(0)",opacity:1}],{duration:240,easing:SNAP});
+}
+function zoom(i){
+  $("zoomName").textContent=i.name;$("zoomImg").src=i.image;$("zoomImg").alt=i.name;$("zoomClose").textContent=T[lang].close;$("zoom").showModal();
+}
+function media(i){
+  const m=el("button","media"),img=el("img");m.type="button";m.setAttribute("aria-label",`${T[lang].zoom}: ${i.name}`);m.onclick=()=>zoom(i);
+  img.alt="";img.loading="lazy";img.decoding="async";
+  img.onload=()=>{
+    if(Math.abs(img.naturalWidth/img.naturalHeight-16/9)<.12)return m.classList.add("wide");
+    const f=el("img","fill");f.alt="";f.src=i.image;m.prepend(f);
+  };
+  img.onerror=()=>{i.image=null;clearTimeout(media.t);media.t=setTimeout(render,100)};  // joins the cards without preview
+  img.src=i.image;m.append(img);return m;
+}
+function button(box,key,label,n,on,pick){
+  const b=el("button",null,label+" ");b.type="button";b.dataset.key=key;b.setAttribute("aria-pressed",on);b.append(el("span","n",n));
+  b.onclick=()=>{pick();limit=PAGE;render(true);[...box.children].find(x=>x.dataset.key===key)?.focus()};box.append(b);
+}
+function options(sel,map,val){sel.replaceChildren(...Object.entries(map).map(([k,v])=>new Option(v,k,false,k===val)))}
+function letter(i){const e=el("span","logo",i.name[0].toUpperCase());e.setAttribute("aria-hidden","true");return e}
+function logo(i){
+  if(!i.logo)return letter(i);
+  const g=el("img","logo");g.alt="";g.loading="lazy";g.width=g.height=40;g.src=i.logo;g.onerror=()=>g.replaceWith(letter(i));return g;
+}
+function card(i){
+  const t=T[lang],li=el("li","card");
+  if(i.image&&i.kind==="theme")li.append(media(i));
+  const b=el("div","body"),h2=el("h2"),a=el("a",null,i.name);a.href=i.url;a.target="_blank";a.rel="noopener";h2.append(a);
+  if(s.tab==="client"||s.tab==="userbot"){const top=el("div","top");top.append(logo(i),h2);b.append(top)}else b.append(h2);
+  b.append(el("p",i.alert?"desc full":"desc",about(i)));
+  const foot=el("div","foot"),tags=el("div","tags");
+  for(const x of fits(i))tags.append(el("span","tag",(s.tab==="plugin"?t.mods:t.plat)[x]));
+  const mark=(text,title)=>{const m=el("span","tag note",text);if(title)m.title=title;tags.append(m)};
+  if(i.channel)mark(t.channel);
+  if(i.version)mark("v"+i.version);
+  if(i.min)mark(i.min+"+",t.minL);
+  if(i.closed)mark(t.closed,t.closedL);
+  if(i.old)mark(t[i.old],i.old==="stale"?t.staleL:"");
+  if(i.auto)mark(t.autoTag,t.autoL);
+  if(i.risk){const r=el("span","tag risk",t.risk);r.title=t.riskL;tags.append(r)}
+  if(i.alert){const r=el("a","tag bad",t.alert);r.href=i.alert;r.target="_blank";r.rel="noopener";tags.append(r)}
+  if(i.image&&i.kind!=="theme"){const z=el("button","tag",t.zoom);z.type="button";z.setAttribute("aria-label",`${t.zoom}: ${i.name}`);z.onclick=()=>zoom(i);tags.append(z)}
+  const num=n=>n.toLocaleString("en",{notation:"compact",maximumFractionDigits:1});
+  const meta=el("p","meta"),part=(text,title)=>{const x=el("span",null,text);if(title)x.title=title;meta.append(x)};
+  const amount=(sign,n,word)=>part(sign+" "+num(n),n.toLocaleString(lang)+" "+word);
+  part(i.author,i.author);
+  if(i.stars!=null)amount("★",i.stars,t.stars);else if(i.likes)amount("♥",i.likes,t.likes);else if(i.subs)part(num(i.subs)+" "+t.subs);else if(i.installs)part("↓ "+i.installs,t.installs);
+  if(i.updated)part(new Date(i.updated).toLocaleDateString(lang,{month:"short",year:"numeric",timeZone:"UTC"}).replace(/\s*г\.$/,""));
+  const get=el("div","get");
+  for(const [k,url] of i.get){const x=el("a",null,t.get[k]||t.btn[k]);x.href=url;x.target="_blank";x.rel="noopener";x.setAttribute("aria-label",`${x.textContent}: ${i.name}`);get.append(x)}
+  if(tags.children.length)foot.append(tags);
+  if(i.get.length)foot.append(get);
+  foot.append(meta);b.append(foot);li.append(b);return li;
+}
+// Cards with a picture come first and the rest follow under a thin strip, so no row mixes tall and short cards.
+function paint(list,phase){
+  const shown=list.slice(0,limit),split=shown.findIndex(i=>!i.image),nodes=shown.map(card);
+  if(s.tab==="theme"&&split>=0){
+    const d=el("li","split");d.append(el("span",null,"NO_PREVIEW // DATA_ONLY"),el("span",null,`${T[lang].noimg}: ${list.filter(i=>!i.image).length}`));nodes.splice(split,0,d);
+  }
+  $("grid").replaceChildren(...nodes);$("more").hidden=list.length<=limit;
+  if(phase)nodes.slice(0,18).forEach((n,k)=>n.animate([
+    {opacity:0,transform:"translateY(8px) scale(.96)",filter:"blur(6px)"},{opacity:1,transform:"none",filter:"blur(0)"}],
+    {duration:220,delay:Math.min(k,9)*18,easing:SNAP,fill:"backwards"}));
+}
+let turn=0;
+function show(list,phase){
+  const id=++turn,g=$("grid");
+  if(!phase||still.matches||!g.children.length)return paint(list,false);
+  const out=g.animate([{opacity:1,transform:"none",filter:"blur(0)"},{opacity:0,transform:"scale(.985)",filter:"blur(6px)"}],{duration:80,easing:"ease-in",fill:"forwards"});
+  setTimeout(()=>{out.cancel();if(id===turn)paint(list,true)},80);
+}
+function render(phase){
+  const t=T[lang];document.documentElement.lang=lang;
+  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+  $("lang").textContent=lang==="ru"?"English":"Русский";$("q").placeholder=t.search;$("q").setAttribute("aria-label",t.searchL);
+  for(const k of ["mod","base","code","get"])$(k).setAttribute("aria-label",t[k+"L"]);document.querySelector("[data-l]").setAttribute("aria-label",t.sites);$("sort").setAttribute("aria-label",t.sortL);
+  const fit=s.tab==="plugin"?t.mods:t.plat;if(!(s.mod in fit))s.mod="";
+  for(const k of ["base","code","get"]){$(k).hidden=s.tab!=="client";if($(k).hidden||!(s[k] in t[k]))s[k]="";options($(k),t[k],s[k])}
+  $("mod").hidden=s.tab==="userbot";if($("mod").hidden)s.mod="";
+  options($("mod"),fit,s.mod);segment($("sort"),Object.entries(t.sorts),s.sort,k=>{s.sort=k;render(true)});$("safe").checked=!!s.safe;$("alive").checked=!!s.alive;
+  const words=s.q.toLowerCase().split(/\s+/).filter(Boolean);
+  const base=items.filter(i=>{const x=`${i.name} ${i.author} ${i.desc} ${about(i)}`.toLowerCase();return(!s.safe||!i.risk)&&(!s.alive||!i.old)&&words.every(w=>x.includes(w))});
+  segment($("tabs"),Object.keys(t.tabs).map(k=>[k,t.tabs[k],base.filter(i=>tabOf(i)===k).length]),s.tab,k=>{s.tab=k;s.f="";s.mod="";limit=PAGE;render(true)});
+  const pool=base.filter(i=>tabOf(i)===s.tab&&(!s.mod||fits(i).includes(s.mod))&&(!s.base||i.base===s.base)&&(!s.code||code(i)===s.code)&&(!s.get||i.get.some(g=>g[0]===s.get)));
+  $("chips").replaceChildren();
+  for(const k in t.f){const n=k?pool.filter(i=>facets(i).includes(k)).length:pool.length;
+    if(n&&(k!=="userbot"||s.tab==="userbot")||!k||s.f===k)button($("chips"),k,t.f[k],n,s.f===k,()=>{s.f=s.f===k?"":k})}
+  let list=rank(pool.filter(i=>!s.f||facets(i).includes(s.f)));
+  if(s.sort==="pop")list=[...list.filter(i=>!i.old),...list.filter(i=>i.old)];
+  if(s.tab==="theme")list=[...list.filter(i=>i.image),...list.filter(i=>!i.image)];
+  $("status").textContent=list.length?`${t.found}: ${list.length}`:t.none;
+  show(list,phase===true);
+  $("date").textContent=`${t.date}: ${updated}`;
+  const p=new URLSearchParams(Object.entries({...s,lang}).filter(([,v])=>v));history.replaceState(null,"","#"+p);
+}
+$("q").value=s.q;
+$("q").oninput=e=>{s.q=e.target.value;limit=PAGE;render()};
+for(const k of ["mod","base","code","get"])$(k).onchange=e=>{s[k]=e.target.value;limit=PAGE;render(true)};
+$("safe").onchange=e=>{s.safe=e.target.checked?"1":"";limit=PAGE;render(true)};
+$("alive").onchange=e=>{s.alive=e.target.checked?"1":"";limit=PAGE;render(true)};
+$("zoomClose").onclick=()=>$("zoom").close();
+$("zoom").onclick=e=>{if(e.target===$("zoom"))$("zoom").close()};
+$("lang").onclick=()=>{lang=lang==="ru"?"en":"ru";render()};
+$("more").onclick=()=>{limit+=PAGE;render()};
+if(location.hostname.endsWith(".github.io")){const r=$("repo");r.href=`https://github.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}`;r.hidden=false}
+fetch("catalog.json").then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{items=d.items;updated=d.updated;render()})
+.catch(()=>{render();$("status").textContent=T[lang].fail});
+</script>
+</body>
+</html>

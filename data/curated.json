@@ -1,0 +1,829 @@
+{
+ "clients": {
+  "telegramdesktop/tdesktop": {
+   "en": "The official desktop client. Most desktop mods are built on it.",
+   "ru": "Официальный клиент для компьютера. На нём основано большинство десктопных модов.",
+   "get": [
+    [
+     "site",
+     "https://desktop.telegram.org"
+    ]
+   ]
+  },
+  "TelegramMessenger/Telegram-Android": {
+   "en": "The official Android app. Most Android mods are built on it.",
+   "ru": "Официальное приложение для Android. На нём основано большинство модов.",
+   "get": [
+    [
+     "play",
+     "https://play.google.com/store/apps/details?id=org.telegram.messenger"
+    ]
+   ]
+  },
+  "TelegramMessenger/Telegram-iOS": {
+   "en": "The official iPhone and iPad app.",
+   "ru": "Официальное приложение для iPhone и iPad.",
+   "get": [
+    [
+     "appstore",
+     "https://apps.apple.com/app/id686449807"
+    ]
+   ]
+  },
+  "TelegramMessenger/telegram-macos": {
+   "en": "The official native client for Mac.",
+   "ru": "Официальный нативный клиент для Mac.",
+   "get": [
+    [
+     "site",
+     "https://macos.telegram.org"
+    ]
+   ]
+  },
+  "TelegramMessenger/Unigram": {
+   "en": "The official client made for Windows.",
+   "ru": "Официальный клиент, сделанный специально для Windows."
+  },
+  "TGX-Android/Telegram-X": {
+   "en": "The official alternative client for Android, built on TDLib.",
+   "ru": "Официальный альтернативный клиент для Android на библиотеке TDLib.",
+   "get": [
+    [
+     "play",
+     "https://play.google.com/store/apps/details?id=org.thunderdog.challegram"
+    ]
+   ]
+  },
+  "Ajaxy/telegram-tt": {
+   "en": "The official web client, version A.",
+   "ru": "Официальный веб-клиент, версия A.",
+   "get": [
+    [
+     "open",
+     "https://web.telegram.org/a/"
+    ]
+   ]
+  },
+  "morethanwords/tweb": {
+   "en": "The official web client, version K.",
+   "ru": "Официальный веб-клиент, версия K.",
+   "get": [
+    [
+     "open",
+     "https://web.telegram.org/k/"
+    ]
+   ]
+  },
+  "exteraSquad/exteraGram": {
+   "en": "Python plugins, Material You themes, icon packs and many interface options. The lite build has no plugins.",
+   "ru": "Плагины на Python, темы Material You, наборы иконок и много настроек интерфейса. В сборке lite плагинов нет.",
+   "fn": [
+    "plugins",
+    "look"
+   ],
+   "get": [
+    [
+     "telegram",
+     "https://t.me/exteraReleases"
+    ]
+   ]
+  },
+  "AyuGram/AyuGram4A": {
+   "en": "An exteraGram fork with ghost mode and saved message history. The public source code is from 2023, new builds come out in the project's channel.",
+   "ru": "Форк exteraGram с режимом призрака и историей сообщений. Открытый код остался от 2023 года, новые сборки выходят в канале проекта.",
+   "fn": [
+    "ghost",
+    "deleted",
+    "plugins",
+    "noads"
+   ],
+   "get": [
+    [
+     "telegram",
+     "https://t.me/AyuGramReleases"
+    ]
+   ],
+   "alive": true
+  },
+  "AyuGram/AyuGramDesktop": {
+   "en": "Ghost mode, message history, anti-recall, streamer mode, custom fonts and a translator.",
+   "ru": "Режим призрака, история и защита от удаления сообщений, режим стримера, свои шрифты и переводчик.",
+   "fn": [
+    "ghost",
+    "deleted",
+    "translate",
+    "look"
+   ]
+  },
+  "exteraless/exteraless": {
+   "en": "Runs exteraGram plugins and asks for permissions for each one. Based on NagramX.",
+   "ru": "Запускает плагины exteraGram и спрашивает разрешения для каждого. Основан на NagramX.",
+   "fn": [
+    "plugins"
+   ]
+  },
+  "Nekogram/Nekogram": {
+   "en": "A small set of extra options. In spring 2026 researchers found that ready-made builds sent users' phone numbers to the developer's bot. The author confirmed it and said the numbers were not stored.",
+   "ru": "Небольшой набор дополнительных функций. Весной 2026 года исследователи нашли, что готовые сборки отправляли номера телефонов боту разработчика. Автор это признал и заявил, что номера не хранились.",
+   "risk": true,
+   "alert": "https://www.opennet.ru/opennews/art.shtml?num=65130"
+  },
+  "NextAlone/Nagram": {
+   "en": "Based on NekoX: message merging, forced copy, quick replies and many small options.",
+   "ru": "Основан на NekoX: объединение сообщений, принудительное копирование, быстрые ответы и много мелких настроек."
+  },
+  "risin42/NagramX": {
+   "en": "A Nagram variant with extra features. Its author archived it in 2026, NagramXF is an active fork.",
+   "ru": "Вариант Nagram с дополнительными функциями. Автор закрыл проект в 2026 году, активный форк: NagramXF."
+  },
+  "Keeperorowner/NagramXF": {
+   "en": "A NagramX fork that includes most features of exteraGram and AyuGram.",
+   "ru": "Форк NagramX, который включает большинство функций exteraGram и AyuGram.",
+   "fn": [
+    "ghost",
+    "deleted"
+   ]
+  },
+  "Telegram-FOSS-Team/Telegram-FOSS": {
+   "en": "The official app without proprietary Google parts. No updates since 2024, Mercurygram is a newer alternative.",
+   "ru": "Официальное приложение без закрытых компонентов Google. Не обновляется с 2024 года, более свежая замена: Mercurygram.",
+   "fn": [
+    "foss"
+   ]
+  },
+  "Mercurygram/Mercurygram": {
+   "en": "A fork without Google services that follows new Telegram versions.",
+   "ru": "Форк без сервисов Google, который следует за новыми версиями Telegram.",
+   "fn": [
+    "foss"
+   ]
+  },
+  "forkgram/TelegramAndroid": {
+   "en": "The official app with dozens of small additions, such as forwarding without the author and unlimited pinned chats.",
+   "ru": "Официальное приложение с десятками мелких дополнений: пересылка без автора, закреплённые чаты без лимита и другое."
+  },
+  "arsLan4k1390/Cherrygram": {
+   "en": "A third-party client with a small set of useful changes, also published on Google Play.",
+   "ru": "Сторонний клиент с небольшим набором полезных изменений, есть и в Google Play.",
+   "get": [
+    [
+     "play",
+     "https://play.google.com/store/apps/details?id=uz.unnarsx.cherrygram"
+    ]
+   ]
+  },
+  "nikitasius/Telegraher": {
+   "en": "Keeps messages that others delete and removes limits of the official app.",
+   "ru": "Сохраняет удалённые собеседниками сообщения и снимает ограничения официального приложения.",
+   "fn": [
+    "deleted"
+   ]
+  },
+  "wrwrabbit/Partisan-Telegram-Android": {
+   "en": "Has a second, false passcode that deletes chosen chats, signs out and sends an SOS message.",
+   "ru": "Второй, ложный код-пароль удаляет выбранные чаты, выходит из аккаунта и отправляет сигнал SOS.",
+   "fn": []
+  },
+  "im030/Momogram": {
+   "en": "Wants to be a successor of NekoX: extra translators including local ones, anti-spam and many options.",
+   "ru": "Хочет стать преемником NekoX: дополнительные переводчики, в том числе локальные, антиспам и много настроек.",
+   "fn": [
+    "translate",
+    "look"
+   ]
+  },
+  "OctoGramApp/OctoGram": {
+   "en": "An open-source client for Android, also on Google Play.",
+   "ru": "Открытый клиент для Android, есть и в Google Play.",
+   "get": [
+    [
+     "play",
+     "https://play.google.com/store/apps/details?id=it.octogram.android"
+    ]
+   ]
+  },
+  "OwlGramDev/OwlGram": {
+   "en": "An unofficial Android client, archived in 2023.",
+   "ru": "Неофициальный клиент для Android, в архиве с 2023 года."
+  },
+  "qwq233/Nullgram": {
+   "en": "A free third-party client based on the official Android app. Its developers promise no ads of their own.",
+   "ru": "Бесплатный сторонний клиент на основе официального приложения. Разработчики обещают не рассылать в нём свою рекламу."
+  },
+  "NekoX-Dev/NekoX": {
+   "en": "The project Nagram is based on.",
+   "ru": "Проект, на котором основан Nagram."
+  },
+  "entinyGram/android": {
+   "en": "Ghost mode, kept deleted messages, saving from protected chats, translation and your own AI providers.",
+   "ru": "Режим призрака, сохранение удалённых сообщений и контента из защищённых чатов, перевод и свои ИИ-сервисы.",
+   "fn": [
+    "ghost",
+    "deleted",
+    "restrict",
+    "translate",
+    "ai",
+    "noads"
+   ]
+  },
+  "moeCrafters/moeGramX": {
+   "en": "A Telegram X fork with a download manager, proxy tools, custom menu order and sticker settings.",
+   "ru": "Форк Telegram X с менеджером загрузок, настройками прокси, своим порядком меню и размером стикеров.",
+   "fn": [
+    "proxy",
+    "look"
+   ]
+  },
+  "monogram-android/monogram": {
+   "en": "A native client in Kotlin and Material 3 with its own MTProto library in Rust. In active development.",
+   "ru": "Нативный клиент на Kotlin и Material 3 со своей библиотекой MTProto на Rust. В активной разработке.",
+   "fn": [
+    "look"
+   ]
+  },
+  "TDesktop-x64/tdesktop": {
+   "en": "Telegram Desktop with some additions. It began as a 64-bit build for Windows.",
+   "ru": "Telegram Desktop с небольшими дополнениями. Начинался как 64-битная сборка для Windows."
+  },
+  "kotatogram/kotatogram-desktop": {
+   "en": "Local folders, forwarding to several chats at once, custom fonts and a compact chat list.",
+   "ru": "Локальные папки, пересылка сразу в несколько чатов, свои шрифты и компактный список чатов.",
+   "fn": [
+    "look"
+   ]
+  },
+  "kukuruzka165/materialgram": {
+   "en": "Telegram Desktop with Material icons, the Google Sans font and its own colour theme.",
+   "ru": "Telegram Desktop с иконками Material, шрифтом Google Sans и собственной цветной темой.",
+   "fn": [
+    "look"
+   ]
+  },
+  "forkgram/tdesktop": {
+   "en": "Telegram Desktop with many small options, for example square avatars.",
+   "ru": "Telegram Desktop со множеством мелких настроек, например квадратными аватарками.",
+   "fn": [
+    "look"
+   ]
+  },
+  "Kindness-Net/AstraGram-Desktop": {
+   "en": "Based on AyuGram, with transparent window backgrounds, a cover player and secret chats on desktop.",
+   "ru": "На основе AyuGram: прозрачный фон окна, плеер с обложками и секретные чаты на компьютере.",
+   "fn": [
+    "look"
+   ]
+  },
+  "fagramdesktop/fadesktop": {
+   "en": "Continues the discontinued FAgram Desktop by FajoX1.",
+   "ru": "Продолжает закрытый FAgram Desktop от FajoX1."
+  },
+  "Snowy-Fluffy/freshGram": {
+   "en": "Everything from AyuGram Desktop and materialgram, plus sandboxed plugins and secret chats.",
+   "ru": "Всё из AyuGram Desktop и materialgram, а ещё плагины в песочнице и секретные чаты.",
+   "fn": [
+    "ghost",
+    "deleted",
+    "plugins",
+    "look"
+   ]
+  },
+  "metawka/exDesktop": {
+   "en": "Material Design 3, icon packs, streamer mode, plugins and features from exteraGram and AyuGram.",
+   "ru": "Material Design 3, наборы иконок, режим стримера, плагины и функции из exteraGram и AyuGram.",
+   "fn": [
+    "plugins",
+    "look",
+    "ghost"
+   ]
+  },
+  "eltavine/SereinGram": {
+   "en": "Ghost mode, message history, filters, translation and AI services of your choice. Every addition is off at first.",
+   "ru": "Режим призрака, история сообщений, фильтры, перевод и ИИ-сервисы на выбор. Все дополнения сначала выключены.",
+   "fn": [
+    "ghost",
+    "deleted",
+    "translate",
+    "ai",
+    "proxy"
+   ]
+  },
+  "NextAlone/Nagram-Qt": {
+   "en": "Nagram for desktop, based on Telegram Desktop.",
+   "ru": "Nagram для компьютера на основе Telegram Desktop."
+  },
+  "NextAlone/Nagram-iOS": {
+   "en": "Nagram for iPhone, based on the official app.",
+   "ru": "Nagram для iPhone на основе официального приложения."
+  },
+  "NextAlone/Nagram-macOS": {
+   "en": "Nagram features inside the native Mac client.",
+   "ru": "Функции Nagram в нативном клиенте для Mac."
+  },
+  "Swiftgram/Telegram-iOS": {
+   "en": "An iOS fork with extra features from the original creator of Nicegram. Available in the App Store.",
+   "ru": "Форк для iOS с дополнительными функциями от создателя Nicegram. Есть в App Store."
+  },
+  "nicegram/Nicegram-iOS": {
+   "en": "An independent client with its own extra features for iPhone.",
+   "ru": "Самостоятельный клиент для iPhone со своими дополнительными функциями."
+  },
+  "nicegram/Nicegram-Android": {
+   "en": "The Android version of Nicegram.",
+   "ru": "Версия Nicegram для Android."
+  },
+  "nicegram/nicegram-desktop": {
+   "en": "The desktop version of Nicegram, based on Telegram Desktop.",
+   "ru": "Nicegram для компьютера на основе Telegram Desktop."
+  },
+  "iebb/mithka": {
+   "en": "A separate client for phones, tablets and computers, available in the main app stores.",
+   "ru": "Отдельный клиент для телефонов, планшетов и компьютеров, есть в основных магазинах приложений."
+  },
+  "NavoMessenger/Navo-Client": {
+   "en": "Several accounts, chat translation, AI summaries and calls. Built with Flutter and TDLib.",
+   "ru": "Несколько аккаунтов, перевод чатов, пересказ с помощью ИИ и звонки. Сделан на Flutter и TDLib.",
+   "fn": [
+    "translate",
+    "ai",
+    "accounts"
+   ]
+  },
+  "paper-plane-developers/paper-plane": {
+   "en": "A GNOME-style client for Linux with support for several accounts. Not feature-complete.",
+   "ru": "Клиент для Linux в стиле GNOME с несколькими аккаунтами. Поддерживает не все функции.",
+   "fn": [
+    "accounts"
+   ]
+  },
+  "ichmagmaus111/ghostgram": {
+   "en": "Ghost mode, deleted and edited messages, chat protection, a voice changer and a built-in VPN.",
+   "ru": "Режим призрака, удалённые и изменённые сообщения, защита чатов, изменение голоса и встроенный VPN.",
+   "fn": [
+    "ghost",
+    "deleted",
+    "proxy"
+   ]
+  },
+  "mapix3/AyuGram-iOS": {
+   "en": "An unofficial AyuGram for iPhone: ghost mode, message history and saving from restricted chats.",
+   "ru": "Неофициальный AyuGram для iPhone: режим призрака, история сообщений и сохранение из защищённых чатов.",
+   "fn": [
+    "ghost",
+    "deleted",
+    "restrict"
+   ]
+  },
+  "shinycake/quill": {
+   "en": "A client written from scratch in Rust, without a browser engine. In beta.",
+   "ru": "Клиент, написанный с нуля на Rust, без браузерного движка. Пока бета."
+  },
+  "Timon2306/oxigram": {
+   "en": "A native client in Rust that uses a few dozen megabytes of memory.",
+   "ru": "Нативный клиент на Rust, который занимает несколько десятков мегабайт памяти."
+  },
+  "N3xtery/Telegacy": {
+   "en": "Runs on old Windows, from NT 3.51 and 95 to XP.",
+   "ru": "Работает на старых Windows: от NT 3.51 и 95 до XP."
+  },
+  "TGwear/TGwear": {
+   "en": "For Android watches. The authors now recommend TGWrist for round screens.",
+   "ru": "Для часов на Android. Для круглых экранов авторы теперь советуют TGWrist."
+  },
+  "Gramony/Gramony": {
+   "en": "For HarmonyOS NEXT. Continues the unmaintained Homogram.",
+   "ru": "Для HarmonyOS NEXT. Продолжает заброшенный Homogram."
+  },
+  "d99kris/nchat": {
+   "en": "One terminal app for Telegram, WhatsApp and Signal.",
+   "ru": "Одно приложение в терминале для Telegram, WhatsApp и Signal."
+  },
+  "paul-nameless/tg": {
+   "en": "Terminal client with custom commands, scripts and playback of voice messages.",
+   "ru": "Клиент для терминала со своими командами, скриптами и прослушиванием голосовых."
+  },
+  "FedericoBruzzone/tgt": {
+   "en": "A simple terminal client written in Rust.",
+   "ru": "Простой клиент для терминала, написан на Rust."
+  },
+  "zevlg/telega.el": {
+   "en": "Telegram inside the Emacs editor.",
+   "ru": "Telegram внутри редактора Emacs."
+  },
+  "cinit/TMoe": {
+   "en": "An Xposed module for several third-party clients, set up inside the app.",
+   "ru": "Модуль Xposed для нескольких сторонних клиентов, настраивается прямо в приложении."
+  },
+  "shatyuka/Killergram": {
+   "en": "An Xposed module that removes sponsored messages and allows saving from restricted chats.",
+   "ru": "Модуль Xposed: убирает рекламные сообщения и разрешает сохранять из защищённых чатов.",
+   "fn": [
+    "noads",
+    "restrict"
+   ]
+  },
+  "Nep-Timeline/Re-Telegram": {
+   "en": "An Xposed module: keeps deleted messages, removes ads, hides stories.",
+   "ru": "Модуль Xposed: сохраняет удалённые сообщения, убирает рекламу, скрывает истории.",
+   "fn": [
+    "deleted",
+    "noads",
+    "restrict"
+   ]
+  },
+  "SpriteOvO/Telegram-Anti-Revoke": {
+   "en": "Kept deleted messages in Telegram Desktop on Windows. No longer maintained.",
+   "ru": "Сохранял удалённые сообщения в Telegram Desktop на Windows. Больше не поддерживается.",
+   "fn": [
+    "deleted"
+   ]
+  },
+  "SysAdminDoc/HushTelegram": {
+   "en": "Patches for the official Android app: no ads or Premium offers, hidden stories, kept deleted messages.",
+   "ru": "Патчи для официального приложения: без рекламы и предложений Premium, скрытые истории, сохранение удалённых.",
+   "fn": [
+    "noads",
+    "deleted",
+    "translate"
+   ]
+  },
+  "w3ltyyy/lead": {
+   "en": "A tweak for Telegram on iOS that keeps deleted and self-destructing messages.",
+   "ru": "Твик для Telegram на iOS: сохраняет удалённые и исчезающие сообщения.",
+   "fn": [
+    "deleted",
+    "restrict"
+   ]
+  },
+  "Neet-Nestor/Telegram-Media-Downloader": {
+   "en": "A user script that downloads photos and videos in Telegram Web, even where saving is restricted.",
+   "ru": "Скрипт для Telegram Web, который скачивает фото и видео даже там, где это запрещено.",
+   "fn": [
+    "restrict"
+   ]
+  },
+  "Heroku-userbot/Heroku": {
+   "en": "A Hikka-style userbot with extra security measures. Install modules only from authors you trust.",
+   "ru": "Юзербот в духе Hikka с дополнительной защитой. Ставьте модули только от тех, кому доверяете."
+  },
+  "hikariatama/hikka": {
+   "en": "A popular userbot with inline buttons, archived in 2025.",
+   "ru": "Популярный юзербот с инлайн-кнопками, в архиве с 2025 года."
+  },
+  "TeamUltroid/Ultroid": {
+   "en": "Plugins plus music in voice and video calls. Based on Telethon.",
+   "ru": "Плагины и музыка в голосовых и видеозвонках. Основан на Telethon."
+  },
+  "TgCatUB/catuserbot": {
+   "en": "A simple userbot based on Telethon.",
+   "ru": "Простой юзербот на Telethon."
+  },
+  "TeamPGM/PagerMaid-Pyro": {
+   "en": "A chat toolkit with its own plugin collection, documented in Chinese.",
+   "ru": "Набор инструментов для чатов со своей коллекцией плагинов, документация на китайском."
+  },
+  "TeleBoxOrg/TeleBox": {
+   "en": "Written in TypeScript, with a plugin store inside and updates on the fly.",
+   "ru": "Написан на TypeScript, внутри есть магазин плагинов и обновление на ходу."
+  },
+  "Dragon-Userbot/Dragon-Userbot": {
+   "en": "Easy to install, uses the Pyrogram library.",
+   "ru": "Легко устанавливается, работает на библиотеке Pyrogram."
+  },
+  "The-MoonTg-project/Moon-Userbot": {
+   "en": "A light userbot with AI text and image tools.",
+   "ru": "Лёгкий юзербот с ИИ для текста и картинок."
+  },
+  "GeekTG/Friendly-Telegram": {
+   "en": "An improved Friendly-Telegram with inline buttons and galleries.",
+   "ru": "Улучшенный Friendly-Telegram с инлайн-кнопками и галереями."
+  },
+  "tm-a-t/TGPy": {
+   "en": "Runs Python code right in your messages.",
+   "ru": "Выполняет код на Python прямо в сообщениях."
+  },
+  "mi-g-alex/Telegram-Monet": {
+   "en": "Makes Telegram themes from the Material You colours of your phone.",
+   "ru": "Делает темы для Telegram из цветов Material You вашего телефона."
+  },
+  "shareui/packit-source": {
+   "en": "A catalog inside a plugin: installs other plugins, icon packs and fonts from within the app.",
+   "ru": "Каталог в виде плагина: ставит другие плагины, наборы иконок и шрифты прямо из приложения."
+  },
+  "D4n13l3k00/tapkofon": {
+   "fn": []
+  },
+  "fazo96/telecommander": {
+   "fn": []
+  },
+  "fahadalijaved/XGram": {
+   "fn": [
+    "look"
+   ]
+  },
+  "smbdsbrain/J2MEgram": {
+   "fn": []
+  },
+  "ing156/VitaPlane": {
+   "fn": []
+  },
+  "temporaryna/NagramXTurbo": {
+   "fn": []
+  },
+  "et-ness/YATGram": {
+   "fn": []
+  },
+  "GuGugramX-Dev/GuGugramX": {
+   "fn": [
+    "look"
+   ]
+  },
+  "droserasprout/healergram": {
+   "fn": []
+  },
+  "MartinatorTime/auto-lspatch": {
+   "fn": []
+  }
+ },
+ "closed": [
+  {
+   "name": "Plus Messenger",
+   "url": "https://plusmessenger.org",
+   "platforms": [
+    "android"
+   ],
+   "en": "A long-running Android client with extra chat and interface options.",
+   "ru": "Клиент для Android с дополнительными настройками чатов и интерфейса, существует много лет.",
+   "base": "android",
+   "get": [
+    [
+     "play",
+     "https://play.google.com/store/apps/details?id=org.telegram.plus"
+    ]
+   ],
+   "author": "rafalense",
+   "fn": [
+    "look"
+   ],
+   "installs": "50M+"
+  },
+  {
+   "name": "iMe Messenger",
+   "url": "https://imem.app",
+   "platforms": [
+    "android"
+   ],
+   "en": "A client with AI tools.",
+   "ru": "Клиент с инструментами на основе ИИ.",
+   "base": "android",
+   "get": [
+    [
+     "play",
+     "https://play.google.com/store/apps/details?id=com.iMe.android"
+    ]
+   ],
+   "author": "iMe Lab",
+   "fn": [
+    "ai"
+   ],
+   "installs": "10M+"
+  },
+  {
+   "name": "Vidogram",
+   "url": "https://play.google.com/store/apps/details?id=org.vidogram.messenger",
+   "platforms": [
+    "android"
+   ],
+   "en": "A third-party client for Android from Google Play.",
+   "ru": "Сторонний клиент для Android из Google Play.",
+   "base": "android",
+   "get": [
+    [
+     "play",
+     "https://play.google.com/store/apps/details?id=org.vidogram.messenger"
+    ]
+   ],
+   "author": "Vidogram Messenger",
+   "fn": [],
+   "installs": "10M+"
+  },
+  {
+   "name": "Graph Messenger",
+   "url": "https://play.google.com/store/apps/details?id=ir.ilmili.telegraph",
+   "platforms": [
+    "android"
+   ],
+   "en": "A third-party client for Android from Google Play.",
+   "ru": "Сторонний клиент для Android из Google Play.",
+   "base": "android",
+   "get": [
+    [
+     "play",
+     "https://play.google.com/store/apps/details?id=ir.ilmili.telegraph"
+    ]
+   ],
+   "author": "Databite",
+   "fn": [],
+   "installs": "10M+"
+  },
+  {
+   "name": "TurboTel Pro",
+   "url": "https://play.google.com/store/apps/details?id=ellipi.messenger",
+   "platforms": [
+    "android"
+   ],
+   "en": "A third-party client for Android from Google Play.",
+   "ru": "Сторонний клиент для Android из Google Play.",
+   "base": "android",
+   "get": [
+    [
+     "play",
+     "https://play.google.com/store/apps/details?id=ellipi.messenger"
+    ]
+   ],
+   "author": "ellipi group",
+   "fn": [],
+   "installs": "1M+"
+  },
+  {
+   "name": "Telega",
+   "url": "https://opennet.ru/65063-telegram",
+   "platforms": [
+    "android",
+    "ios"
+   ],
+   "en": "Listed as a warning. In March 2026 researchers reported that it routes traffic through its own servers, which makes it possible to read messages. The developers denied this. The link opens the report.",
+   "ru": "Добавлен как предупреждение. В марте 2026 года исследователи сообщили, что он ведёт трафик через свои серверы и это позволяет читать переписку. Разработчики это отрицали. Ссылка ведёт на разбор.",
+   "base": "android",
+   "get": [],
+   "author": "Telega",
+   "fn": [],
+   "risk": true,
+   "alert": "https://opennet.ru/65063-telegram"
+  }
+ ],
+ "channels": [
+  {
+   "channel": "exteraPlugins",
+   "kind": "plugin",
+   "name": "Trusted Plugins",
+   "url": "https://t.me/addlist/pPhOtEq00KhjYTc6",
+   "en": "Trusted plugin channels from the official exteraGram plugin channel, in one folder.",
+   "ru": "Проверенные каналы с плагинами из официального канала exteraGram, одной папкой."
+  },
+  {
+   "channel": "exteraPluginsSup",
+   "kind": "plugin",
+   "en": "A moderated plugin catalog for exteraGram and AyuGram. Most plugins on this page come from it.",
+   "ru": "Каталог плагинов для exteraGram и AyuGram с модерацией. Большинство плагинов на этой странице взято из него."
+  },
+  {
+   "channel": "exteraIcons",
+   "kind": "theme",
+   "en": "Icon packs for exteraGram.",
+   "ru": "Наборы иконок для exteraGram."
+  },
+  {
+   "channel": "AndroidThemes",
+   "kind": "theme",
+   "en": "A large collection of themes for Android.",
+   "ru": "Большая коллекция тем для Android."
+  },
+  {
+   "channel": "themes",
+   "kind": "theme",
+   "en": "A large collection of themes for Telegram Desktop.",
+   "ru": "Большая коллекция тем для Telegram Desktop."
+  },
+  {
+   "channel": "tgthemes",
+   "kind": "theme",
+   "en": "Themes for desktop, Android, Telegram X and iOS.",
+   "ru": "Темы для компьютера, Android, Telegram X и iOS."
+  },
+  {
+   "channel": "themesandroid",
+   "kind": "theme",
+   "en": "Themes for Android.",
+   "ru": "Темы для Android."
+  },
+  {
+   "channel": "bleizixPlugins",
+   "kind": "plugin"
+  },
+  {
+   "channel": "CactusPlugins",
+   "kind": "plugin"
+  },
+  {
+   "channel": "meeownnews",
+   "kind": "plugin"
+  },
+  {
+   "channel": "swagnonher",
+   "kind": "plugin"
+  },
+  {
+   "channel": "RnPlugins",
+   "kind": "plugin"
+  },
+  {
+   "channel": "PESSDES_Plugins",
+   "kind": "plugin"
+  },
+  {
+   "channel": "shikaatuxplugins",
+   "kind": "plugin"
+  },
+  {
+   "channel": "mishabotov",
+   "kind": "plugin"
+  },
+  {
+   "channel": "anivPlugins",
+   "kind": "plugin"
+  },
+  {
+   "channel": "HzzzPlugins",
+   "kind": "plugin"
+  },
+  {
+   "channel": "KangelPlugins",
+   "kind": "plugin"
+  },
+  {
+   "channel": "coshize",
+   "kind": "plugin"
+  },
+  {
+   "channel": "extera_plugin",
+   "kind": "plugin"
+  },
+  {
+   "channel": "Mkataba",
+   "kind": "plugin"
+  },
+  {
+   "channel": "n08i40k_extera",
+   "kind": "plugin"
+  },
+  {
+   "channel": "MaxExteraPlugins",
+   "kind": "plugin"
+  },
+  {
+   "channel": "ApplePlugins",
+   "kind": "plugin"
+  },
+  {
+   "channel": "MorePlugins",
+   "kind": "plugin"
+  }
+ ],
+ "plugin_channel": "exteraPluginsSup",
+ "packit": "https://raw.githubusercontent.com/shareui/packit/HEAD/configs/plugins.json",
+ "max_age_days": 730,
+ "theme_makers": [
+  "mi-g-alex/Telegram-Monet",
+  "therxmv/Telegram-Themer",
+  "nxoim/Telemone",
+  "ThemerBot/ThemerBot",
+  "guillaumeboehm/wal-telegram",
+  "MrYadro/TDeskDroid",
+  "alexesprit/TDroidDesk",
+  "ZeusOfTheCrows/telegram-theming-reference",
+  "realgvard/telegram_theme_customizer",
+  "halisbread/ThemeFactory",
+  "snejugal/attheme-editor",
+  "TopPro104/attheme-to-tdesktop-theme"
+ ],
+ "blocked": {
+  "Dulswi/Telegram-Premium": "promises free Premium through an exploit",
+  "Manuiq/Telegram-Premium": "promises free Premium",
+  "GearGram/GearGram": "mass messaging",
+  "ldxm666/TeleVip-Desktop": "closed hook inside an open shell",
+  "MKultra6969/MKfakepayment": "payment bypass",
+  "TakNone/LiveProto": "a library",
+  "fewensa/telegram-client": "a library",
+  "p-vorobyev/spring-boot-starter-telegram": "a library",
+  "rubenlagus/Tsupport": "for Telegram support staff"
+ },
+ "auto": {
+  "min_stars": 20,
+  "min_age_days": 30,
+  "queries": [
+   "topic:telegram-client",
+   "topic:telegram-desktop",
+   "topic:telegram-android",
+   "topic:telegram-ios",
+   "topic:exteragram",
+   "topic:ayugram",
+   "topic:tdesktop",
+   "\"telegram client\" in:description",
+   "\"client for telegram\" in:description",
+   "\"telegram desktop\" in:description",
+   "\"telegram for android\" in:description",
+   "\"unofficial telegram\" in:description",
+   "\"third-party telegram\" in:description"
+  ]
+ }
+}

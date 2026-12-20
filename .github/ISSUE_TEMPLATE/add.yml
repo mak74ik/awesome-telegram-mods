@@ -1,0 +1,16 @@
+name: Add a project / Добавить проект
+description: Suggest a Telegram client, plugin, theme or userbot
+title: "Add: "
+body:
+  - type: input
+    id: link
+    attributes: {label: Link / Ссылка, description: "Repository, website or Telegram channel / Репозиторий, сайт или канал", placeholder: "https://github.com/owner/project"}
+    validations: {required: true}
+  - type: input
+    id: platforms
+    attributes: {label: Platforms or mods / Платформы или моды, placeholder: "Android, exteraGram"}
+    validations: {required: true}
+  - type: textarea
+    id: about
+    attributes: {label: What does it do? / Что он делает?}
+    validations: {required: true}

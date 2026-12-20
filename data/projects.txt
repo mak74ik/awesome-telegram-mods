@@ -1,0 +1,484 @@
+# repository | group | platforms | base | flags | name (optional)
+# group: official, client (separate app), tool (module, tweak or patch for the official app), userbot, modules (for userbots), theme
+# platforms: w Windows, m macOS, l Linux, b browser, a Android, i iOS, o watches, TVs, feature phones and other devices
+# base: A Telegram Android, D Telegram Desktop, I Telegram iOS, X Telegram X, M Telegram macOS, W Telegram Web, S written from scratch
+# flags: t = runs in a terminal, r = risky, a = abandoned even if the repository has recent commits
+# Stars, dates, versions, pictures and descriptions come from GitHub.
+
+# Official
+telegramdesktop/tdesktop | official | wml | S | | Telegram Desktop
+TelegramMessenger/Telegram-Android | official | a | S | | Telegram for Android
+TelegramMessenger/Telegram-iOS | official | i | S | | Telegram for iOS
+TelegramMessenger/telegram-macos | official | m | S | | Telegram for macOS
+TelegramMessenger/Unigram | official | w | S | | Unigram
+TGX-Android/Telegram-X | official | a | S | | Telegram X
+Ajaxy/telegram-tt | official | b | S | | Telegram Web A
+morethanwords/tweb | official | b | S | | Telegram Web K
+
+# Android: forks
+exteraSquad/exteraGram | client | a | A
+AyuGram/AyuGram4A | client | a | A | | AyuGram for Android
+exteraless/exteraless | client | a | A
+Nekogram/Nekogram | client | a | A
+NextAlone/Nagram | client | a | A
+risin42/NagramX | client | a | A
+Keeperorowner/NagramXF | client | a | A
+temporaryna/NagramXTurbo | client | a | A | | Nagram X Turbo
+Telegram-FOSS-Team/Telegram-FOSS | client | a | A
+Mercurygram/Mercurygram | client | a | A
+forkgram/TelegramAndroid | client | a | A | | Forkgram
+forkgram/forkgram-classic | client | a | A | | Forkgram Classic
+arsLan4k1390/Cherrygram | client | a | A
+nikitasius/Telegraher | client | a | A
+wrwrabbit/Partisan-Telegram-Android | client | a | A | | Partisan Telegram
+nicegram/Nicegram-Android | client | a | A | | Nicegram for Android
+im030/Momogram | client | a | A
+OctoGramApp/OctoGram | client | a | A
+OwlGramDev/OwlGram | client | a | A
+qwq233/Nullgram | client | a | A
+NekoX-Dev/NekoX | client | a | A
+Catogram/Catogram | client | a | A
+entinyGram/android | client | a | A | | entinyGram
+imemessenger/iMe-Android | client | a | A | a | iMe Messenger (old source)
+eltavine/SereinGram-Android | client | a | A | | SereinGram for Android
+Ettacent/NimarkoGram | client | a | A
+FoxCoderGit/AstraGram | client | a | A
+AltSquad/MoltenGram | client | a | A
+Primeevokak/PrimeGram | client | a | A
+linkigram/LinkiGram | client | a | A
+shashachkaaa/Glassgram | client | a | A
+zapret-discordyoutube/ZaStoGram | client | a | A
+priyanikkk/YiliGram | client | a | A
+ZailoxTT/ZettaGram | client | a | A
+ChiyoMeow/ChiyoGram | client | a | A
+BBedeo/exfullgram | client | a | A
+Koustubh12345/TenseiGram | client | a | A
+joycecurcirt539-dot/MirrlyGram | client | a | A
+NullCoreDeveloper/NullcoreGram | client | a | A
+Th3Nekit/Finegram | client | a | A
+Aoigram/Aoigram | client | a | A
+alexandeer1/Alexgram | client | a | A
+AxiOm-Labs-Dev/Tejar | client | a | A
+optimumpr/Optogram | client | a | A
+sinkclose/Xenon | client | a | A
+SU4G3/Ayuless | client | a | A
+owpengram/owpengram-android-client | client | a | A | | owpengram for Android
+thesv4k/NagramNX | client | a | A
+Regstar2/telegram-wsp | client | a | A
+hugecatdev/Dmgram | client | a | A
+et-ness/YATGram | client | a | A
+D1ZZY4/NagramXF-Extera | client | a | A
+pixelio76/LiquidGram | client | a | A
+SkyBotsDeveloper/Elitegram | client | a | A
+BBGGVP5/NebulaGram | client | a | A
+risin42/Nekogram | client | a | A | | Nekogram (risin42 build)
+Dr4iv3rNope/NotSoAndroidAyuGram | client | a | A
+feedelphix/telegram_foss_fork | client | a | A | | Telegram FOSS fork
+professorDeveloper/Milliygram | client | a | A
+Qorvhex/QorvhexGram | client | a | A
+nekohasekai/NebulaAndroid | client | a | A | | Nebula
+CharlotteFallices/Nekogram | client | a | A | | Nekogram (CharlotteFallices)
+smarts-uz/SmartGram | client | a | A
+AmanoTeam/Customgram | client | a | A
+xiaobaiweinuli/Telegram | client | a | A | | Telegram (xiaobaiweinuli build)
+Ivan-k0/plumagram-android | client | a | A | | PlumaGram
+fossSquad/re-extera | client | a | A
+GuGugramX-Dev/GuGugramX | client | a | A
+BercX/NagramXF-Stealth | client | a | A
+soctrungkien/Hihigram | client | a | A
+HmnDev-Tech/tokogram | client | a | A
+ksnxdev/Calamus | client | a | A
+
+# Android: Telegram X and from scratch
+moeCrafters/moeGramX | client | a | X
+AyuGram/AyuGramX | client | a | X
+fahadalijaved/XGram | client | a | X
+monogram-android/monogram | client | a | S | | Monogram
+MG-Devs-Team/Mategram | client | a | S
+kyra-labs/pingogram-android | client | a | S | | Pingogram
+JettaXP/pixelGram-android | client | a | S | | pixelGram
+TemaSil/TelegramYou | client | a | S
+zhenyaarcher-a11y/WPgram | client | a | S
+LyoSU/hortay-android | client | a | S | | Hortay
+daveragos/gramx | client | ai | S
+dima-xd/nullgram | client | a | S | | Nullgram (Flutter)
+indritbashkimi/TelegramExample | client | a | S
+dracu-lah/TMPlayer | client | ao | S
+
+# Desktop forks
+AyuGram/AyuGramDesktop | client | wml | D | | AyuGram Desktop
+TDesktop-x64/tdesktop | client | wml | D | | 64Gram
+kotatogram/kotatogram-desktop | client | wml | D | | Kotatogram
+kukuruzka165/materialgram | client | wml | D
+forkgram/tdesktop | client | wml | D | | Forkgram Desktop
+NextAlone/Nagram-Qt | client | wml | D | | Nagram Qt
+Kindness-Net/AstraGram-Desktop | client | wml | D | | AstraGram Desktop
+fagramdesktop/fadesktop | client | wml | D | | FAgram Desktop
+Snowy-Fluffy/freshGram | client | wl | D
+metawka/exDesktop | client | wml | D
+nicegram/nicegram-desktop | client | wml | D | | Nicegram Desktop
+eltavine/SereinGram | client | wml | D
+Sea-n/tdesktop | client | wml | D | | Telegreat
+procxx/kepka | client | wml | D | | Kepka
+gettele/desktop | client | wml | D | | Tele Desktop
+Bush2021/ayugram | client | wm | D | | AyuGram Desktop (Bush2021 build)
+yukigram/yukigram | client | l | D
+yukigram/yukigram-legacy | client | wl | D
+frknkrc44/NFGram | client | w | D
+mawwki/MawGram | client | wl | D
+rabbitgramdesktop/rabbitgramdesktopold | client | w | D | | rabbitGram Desktop
+win32ss/Telegram_Old_Win | client | w | D | | Telegram for old Windows
+owpengram/owpengram-desktop-client | client | wml | D | | owpengram Desktop
+MrCheatEugene/AyuGramDesktop-PLEngine | client | w | D | | AyuGram Desktop PLEngine
+plshours/HorusGram-Desktop | client | wl | D
+bl0-k/BlockGramDesktop | client | w | D
+nanodevmc/oxDesktop | client | wl | D
+fepai/ExteraGramDesktop | client | w | D
+seegram/seegram-desktop | client | wml | D
+slpkbt/SleepyGram | client | wml | D
+iluaii/tilegram | client | l | D
+ichmagmaus111/GhostgramPC | client | wm | D
+ByeBye-Bym/AyuGramDesktop-Plagin | client | w | D | | AyuGram Desktop with Python plugins
+confeden/Novagram | client | wa | D
+Francesco149/better-tdesktop | client | l | D
+telegramdesktop/tdx | client | wml | D
+fucksynth/fuckgram | client | wl | D
+
+# Desktop: from scratch
+paper-plane-developers/paper-plane | client | l | S | | Paper Plane
+shinycake/quill | client | wml | S | | Quill
+Timon2306/oxigram | client | wml | S | | Oxigram
+ombra-chat/ombra-chat | client | l | S | | Ombra Chat
+FinchGram/FinchGram | client | m | S
+mrcook1e-ai/telegram-adwaita | client | l | S | | Telegram Adwaita
+KDE/tok | client | l | S | | Tok
+ExposedCat/Meowgram | client | l | S
+ccnmxns/Aircraft | client | l | S
+rafaelmardojai/Telex | client | l | S
+Aseman-Land/Cutegram | client | wml | S
+sialan-labs/sigram | client | wml | S
+N3xtery/Telegacy | client | w | S
+hihain/UnigramMobile | client | wo | S | | Unigram Mobile
+p-vorobyev/telegram-desktop-compose-multiplatform | client | wml | S | | Telegram Desktop Compose
+xndrpr/telefly | client | wml | S
+xndrpr/omegram | client | wml | S
+JunDevX/MacGram | client | wml | S
+egramtel/egram.tel | client | wml | S | | Egram
+voltapp/volt | client | m | S | | Volt
+hamed7ir/TelegArm | client | w | S
+mollykitten/mollygram | client | wml | S
+jawhien/easygram | client | w | S
+mlapps88/t-access-accessible-telegram-client | client | w | S | | TAccess
+zevlg/telega.el | client | wml | S | t
+ircfspace/teleMirror | client | wml | S
+
+# macOS and iOS
+Swiftgram/Telegram-iOS | client | i | I | | Swiftgram
+nicegram/Nicegram-iOS | client | i | I | | Nicegram for iOS
+NextAlone/Nagram-iOS | client | i | I | | Nagram for iOS
+NextAlone/Nagram-macOS | client | m | M | | Nagram for macOS
+mapix3/AyuGram-iOS | client | i | I | | AyuGram for iOS (mapix3)
+ichmagmaus111/ayugram-ios | client | i | I | | AyuGram for iOS (ichmagmaus111)
+ichmagmaus111/ghostgram | client | i | I | | Ghostgram
+oddmerge/AyuGram-Neo | client | i | I
+jerkgram/Jerkgram-iOS | client | i | I | | Jerkgram
+neosay-dev/VoidGram | client | iawml | I
+nepcukk/Darkgram | client | i | I
+dedsec-reth0/astragram | client | i | I | | AstraGram for iOS
+FastgramApp/Fastgram-iOS | client | i | I | | Fastgram
+Wraithgram/ios | client | i | I | | Wraithgram
+vibeDN/ViboGram | client | i | I
+Postuf/Telegram-iOS-Double-Bottom-Postufgram | client | i | I | | Postufgram
+imemessenger/iMe-iOS | client | i | I | a | iMe for iOS (old source)
+levochkaa/BetterTG | client | i | S
+mock-foundation/moc | client | mi | S | | Moc
+macneil78/Hushh | client | m | S
+sqmrak/exteria | client | i | S
+IllyaGIF/Onegram | client | i | S
+doctashay/telegram-ppc | client | m | S | | Telegram for PowerPC Mac
+
+# Several platforms
+iebb/mithka | client | wmlai | S | | Mithka
+NavoMessenger/Navo-Client | client | wmai | S | | Navo
+ivk1800/telegram-flutter | client | ai | S | | Telegram Flutter
+evgfilim1/ftg | client | ai | S | | FTG (Flutter)
+procrastine-inc/minimalistic-telegram | client | wmla | S
+icenfame/telegram | client | ai | S | | Telegram React Native
+guidegram/guidegram | client | wml | S
+
+# Browser
+evgeny-nadymov/telegram-react | client | b | S | | Telegram React
+ajisth69/clashgram | client | b | W | | Clashgram
+shinovon/mpgram-web | client | bo | S | | MPGram Web
+spalt08/telegram-js | client | b | S
+DIBgram/DIBgram | client | b | S
+goodmind/treact | client | b | S
+Yumcoder-dev/yumgram | client | b | S
+D4n13l3k00/tapkofon | client | bo | S
+H2xDev/v-telegram | client | b | S
+
+# Terminal
+d99kris/nchat | client | ml | S | t
+paul-nameless/tg | client | ml | S | t
+FedericoBruzzone/tgt | client | wml | S | t
+sorokin-vladimir/tele | client | wml | S | t
+iebb/termgram | client | wml | S | t | termgram (iebb)
+vtr0n/TelegramTUI | client | ml | S | t
+Nanoseb/ncTelegram | client | ml | S | t
+AndreiRegiani/termgram | client | wml | S | t | termgram (AndreiRegiani)
+leonid-shutov/tuigram | client | wml | S | t
+bercly0b/rtg | client | ml | S | t
+strawberry-code/tuilegram | client | wml | S | t
+ar1ja/arigram | client | ml | S | t
+shelomentsevd/telegramgo | client | wml | S | t
+tlgrcli/tlgr | client | wml | S | t
+kfastov/tgcli | client | wml | S | t
+imtaqin/telegram-cli | client | wml | S | t | telegram-cli (imtaqin)
+k4dy/telegramtui | client | wml | S | t
+Kumneger0/cligram | client | wml | S | t
+mxmkhv/telegram-console | client | wml | S | t
+t0d0r/lazygram | client | ml | S | t
+codistiano/focused-telegram | client | wml | S | t
+pxp9/zigram | client | ml | S | t
+hcpl/tg-tui | client | wml | S | t
+thamma/tttc | client | ml | S | t
+fazo96/telecommander | client | ml | S | t
+RogueScholar/telegram-cli | client | ml | S | t | telegram-cli (RogueScholar)
+
+# Watches, TVs, phones and everything else
+TGwear/TGwear | client | o | A
+gohj99/Telewatch | client | o | A
+TGWrist/TGWrist | client | o | S
+mercurytelegram/Mercury | client | o | S
+daino-selvatico/DainoGram | client | o | S
+goldjpg/Wearable-Messenger | client | o | S
+TomBolger/Pebblegram | client | o | S
+saieshshirodkar/Tele | client | o | S | | Tele (Android TV)
+aravindbuilds/TelegramVideoTV | client | o | S
+solomonBoltin/TelegramTv | client | o | S
+keygenqt/android-tvgram | client | o | S
+hariomgupta70427/HardPlay | client | ao | S
+cyan-2048/solid-telekram | client | o | S
+arma7x/svelte-telekram | client | o | S
+arma7x/telekram | client | o | S
+azagramac/telegram-kaios | client | o | S
+likidu/kaigram | client | o | S
+Gramony/Gramony | client | o | S
+HomoArk/Homogram | client | o | S
+GaryChangCN/harlgram | client | o | S
+QtGram/harbour-sailorgram | client | o | S | | Sailorgram
+Wunderfitz/harbour-fernschreiber | client | o | S | | Fernschreiber
+blacksailer/depecher | client | o | S | | Depecher
+chstem/harbour-mercury | client | o | S | | Mercury for Sailfish
+ubports/telegram-app | client | lo | S | | Telegram for Ubuntu Touch
+kutegram/client | client | wo | S | | Kutegram
+kutegram/client-quick | client | o | S | | Kutegram Quick
+kutegram/quick | client | o | S | | Kutegram (Qt Quick)
+Symnok/Symbigram | client | o | S
+qtinsider/meegram2 | client | o | S | | MeeGram
+smbdsbrain/J2MEgram | client | o | S
+estifanosbereket1/telelite | client | o | S
+monobogdan/microtg | client | wo | S
+kaffeine1/telegram-amiga | client | o | S
+ing156/VitaPlane | client | o | S
+jblanked/FlipTelegram | client | o | S
+d3d0n/terngram | client | o | S
+evgeny-nadymov/telegram-wp | client | o | S | | Telegram for Windows Phone
+hpi-swa-teaching/TelegramClient | client | wml | S | | TelegramClient for Squeak
+
+# Modules, tweaks and patches for the official app
+cinit/TMoe | tool | a
+shatyuka/Killergram | tool | a
+AetherMagee/KillergramNeo | tool | a
+Nep-Timeline/Re-Telegram | tool | a
+hxreborn/Re-Telegram-CherryFork | tool | a
+SpriteOvO/Telegram-Anti-Revoke | tool | w
+std-microblock/TGStickerProvider | tool | a
+5ec1cff/MyInjector | tool | a
+5ec1cff/TGFucker | tool | a
+SysAdminDoc/HushTelegram | tool | a
+AraafRoyall/Telegram-Speed-Hook | tool | a
+igormsc/ai.noads.NoAdsTelegram | tool | a | | | NoAdsTelegram
+Nep-Timeline/Telegram-AntiRecall | tool | a
+fzer0x/TeleVipX | tool | a
+YuanhaoBei/TG-Liquid-Glass | tool | a
+droserasprout/healergram | tool | a
+p1neappleXpress/Telegram-recorder | tool | a
+KunoiSayami/blackgram | tool | a
+ztszts777/nagramxf-enhancements | tool | a
+MartinatorTime/auto-lspatch | tool | a
+Layerex/telegram-desktop-patches | tool | l
+w3ltyyy/lead | tool | i
+m1ronx1412/mxgram | tool | i
+Aj3radi/TGExtra | tool | i
+iosrxwy/Telegram-No-Force-Update | tool | i
+albyvar/BetterTelegram | tool | i
+Neet-Nestor/Telegram-Media-Downloader | tool | b
+VChet/telegram-ad-filter | tool | b
+peppelg/TDeskMulti | tool | wl
+aldomann/telegram-systray-icons | tool | l
+png2378/telegram-icon-updater | tool | l
+0FL01/AyuGramDesktop-flatpak | tool | l | | | AyuGram Desktop Flatpak
+ndfined-crp/ayugram-desktop | tool | l | | | AyuGram Desktop for NixOS
+
+# Userbots
+Heroku-userbot/Heroku | userbot
+hikariatama/hikka | userbot | | | | Hikka
+TeamUltroid/Ultroid | userbot
+TgCatUB/catuserbot | userbot
+TeamPGM/PagerMaid-Pyro | userbot
+UsergeTeam/Userge | userbot
+TeleBoxOrg/TeleBox | userbot
+Dragon-Userbot/Dragon-Userbot | userbot
+The-MoonTg-project/Moon-Userbot | userbot
+RaphielGang/Telegram-Paperplane | userbot
+Prince-Mendiratta/X-tra-Telegram | userbot
+GeekTG/Friendly-Telegram | userbot | | | | GeekTG
+friendly-telegram/friendly-telegram | userbot
+kdrag0n/pyrobud | userbot
+tm-a-t/TGPy | userbot
+udf/uniborg | userbot
+xorgram/xor | userbot
+athphane/userbot | userbot
+kantek/kantek | userbot
+userbotindo/caligo | userbot
+KenHV/KensurBot | userbot
+GigaUserbot/GIGA | userbot
+TG-UserBot/TG-UserBot | userbot
+AmanoTeam/UserLixo | userbot
+kastaid/getter | userbot
+mrismanaziz/Man-Userbot | userbot
+fly-telegram/fly-telegram | userbot
+RimTUB/RimTUB | userbot
+
+# Modules for userbots
+TeamPGM/PagerMaid_Plugins_Pyro | modules | | | | PagerMaid-Pyro plugins
+TeleBoxOrg/TeleBox-Plugins | modules
+TeamUltroid/UltroidAddons | modules
+TgCatUB/CatPlugins | modules
+Dragon-Userbot/custom_modules | modules | | | | Dragon custom modules
+pixwet/Astro-modules | modules
+iamnalinor/FTG-modules | modules
+yummy1gay/modules | modules | | | | yummy1gay modules
+Ruslan-Isaev/modules | modules | | | | Ruslan-Isaev modules
+KorenbZla/HikkaModules | modules
+N3rcy/modules | modules | | | | N3rcy modules
+FajoX1/FAmods | modules
+ZetGoHack/Nullmod | modules
+MuRuLOSE/limoka | modules
+
+# Theme makers and references
+mi-g-alex/Telegram-Monet | theme | a
+therxmv/Telegram-Themer | theme | a
+nxoim/Telemone | theme | a
+ThemerBot/ThemerBot | theme | wamio
+guillaumeboehm/wal-telegram | theme | l
+MrYadro/TDeskDroid | theme | wmla
+alexesprit/TDroidDesk | theme | wmla
+ZeusOfTheCrows/telegram-theming-reference | theme | wmlai
+realgvard/telegram_theme_customizer | theme | wml
+# Themes
+catppuccin/telegram | theme | wmlai | | | Catppuccin
+dracula/telegram | theme | wml | | | Dracula for Desktop
+dracula/telegram-android | theme | a | | | Dracula for Android
+dracula/telegram-ios | theme | i | | | Dracula for iOS
+makipom/MomoTalk-Telegram | theme | wml | | | MomoTalk
+maximilionus/telegram-dark-shell | theme | wmlai | | | Dark Shell
+MasterGroosha/telegram-soliddark-theme | theme | wmla | | | Solid Dark
+gilbertw1/telegram-gruvbox-theme | theme | wml | | | Gruvbox (gilbertw1)
+indev29/telegram-gruvbox | theme | wml | | | Gruvbox (indev29)
+y0av/telegram-gruvbox | theme | wml | | | Gruvbox (y0av)
+ttohin/tdesktop-gruvbox-dark-medium | theme | wml | | | Gruvbox Dark Medium
+a-partovii/Gotham-Nights.tgx-theme | theme | a | | | Gotham Nights
+MairwunNx/AnotherStorm | theme | wml
+rikumi/telegram-theme-wxblack | theme | wml | | | WeChat Black
+gilbertw1/telegram-nord-theme | theme | wml | | | Nord
+Recouse/TDesktop-Dark-Theme | theme | wml
+extratone/t | theme | wmlai | | | extratone's themes
+MrYadro/TeleArc | theme | wml
+MrYadro/TeleArcAndroid | theme | a
+michaelkisiel/ubuntu-dark-telegram-theme | theme | wml | | | Ubuntu Dark
+michaelkisiel/ubuntu-light-telegram-theme | theme | wml | | | Ubuntu Light
+futpib/breeze-tdesktop-theme | theme | wml | | | Breeze
+GiovanniGrieco/tdesktop-material-dark | theme | wml | | | Material Dark
+SuperPaintman/Tomorrow-Night-Telegram-Theme | theme | wml | | | Tomorrow Night
+SpiritCroc/DefaultDarkTheme-telegram | theme | wmla | | | Default Dark
+V8V88V8V88/Telegram-GTK4-Libadwaita-Theme | theme | l | | | GTK4 Libadwaita
+ponsfrilus/ponsfrilus.tdesktop-theme | theme | wml | | | ponsfrilus
+luispengler/telegram-desktop-themes | theme | wml | | | luispengler's themes
+Costeer/Nothing-Telegram-Theme | theme | a | | | Nothing
+VChet/telegram-vanilla-dark-desktop | theme | wml | | | Vanilla Dark
+Gururaj26/TDesktop-Darktheme | theme | wml
+Treeki/darkgram | theme | i
+rideee/one-dark-telegram | theme | wml | | | One Dark
+huezo/dracula-theme | theme | a | | | Dracula (huezo)
+danyspin97/AzureTheme | theme | wml
+and3rson/telegram-numix-theme | theme | wml | | | Numix
+alvinbhou/MaTerialgram | theme | b
+Fenimoure/Telegram-Adwaita-Dark-theme | theme | wml | | | Adwaita Dark
+halisbread/ThemeFactory | theme | wmla
+snejugal/attheme-editor | theme | a
+granin/Telegram-Solarized | theme | wml | | | Solarized
+gzSoares/Dark-Light-Telegram-Theme | theme | wml
+WSTxda/Material-Design-Theme | theme | a | | | Material Design for Telegram X
+vguzev/telegram-darcula-theme | theme | wml | | | Darcula
+TopPro104/attheme-to-tdesktop-theme | theme | wmla
+yazdipour/TelegramTheme | theme | wml | | | yazdipour's theme
+Recouse/TDesktop-Dark-Blue-Theme | theme | wml | | | Dark Blue
+
+# Plugins on GitHub. The base column says which mods they are for:
+# E exteraGram, Y AyuGram, L exteraless, P AyuGram Desktop PLEngine, T TenseiGram
+shareui/packit-source | plugin | a | EY | | PackIt
+0x11DFE/Auto-Forwarder-Plugin | plugin | a | E | r
+mr-Vestr/plugins | plugin | a | EYL | | mr-Vestr plugins
+nonFeature/LiteGram | plugin | a | E
+repinek/LegacyGram | plugin | a | E
+AyugramTop/Plugins | plugin | a | EY | | ArtemPlugins
+Th3Nekit/Th3ProxyTools | plugin | a | E
+fan-world-me/extragram_plugins | plugin | a | EY | | fan-world-me collection
+hesCalledAJ/MusicPlus | plugin | a | E
+py-sato/Privacy-Cleaner | plugin | a | E
+MKultra6969/MK_OlbanskiyLang | plugin | a | E
+MKultra6969/MK_PluginSec | plugin | a | E
+AlexeiCrystal/extera-plugins | plugin | a | E | | AlexeiCrystal plugins
+d1str1butive/tg-ws-exteragram-plugin | plugin | a | E
+MKultra6969/MK_ExteraWeather | plugin | a | E
+n08i40k/tg-streaks | plugin | a | EY
+The-MoonTg-project/extera-plugins | plugin | a | E | | MoonTg plugins
+L0lopop/Link-Guard | plugin | a | EY
+pixwet/CactusPlugins | plugin | a | EY
+AltairGeo/prerevolution-russian-plugin | plugin | a | E
+QZy-inf/tg-linkkit | plugin | a | EY | | TG LinkKit
+BreadToBad/TeleGlass | plugin | a | EY
+frisk1127/PanguForExteragram | plugin | a | E
+Altuskhins/AltyLib | plugin | a | E
+MrCheatEugene/AyuSamplePlugin | plugin | w | P
+hairpin01/inline-timer | plugin | a | E
+K3NOXOFFICIAL/exteragram-plugins | plugin | a | E | | K3NOX collection
+ageekapple/exteragram-plugins | plugin | a | E | | ageekapple collection
+s0NRAYY/e2ee-exteragram-plugin | plugin | a | E | | E2EE
+MKultra6969/mk-UItweaks | plugin | a | E
+PapyrusRus/AyuMusic | plugin | a | E
+WhoIS7-code/paranoia-security | plugin | a | EY
+plsfr/cleannavplugin | plugin | a | EY
+vcvkk/extCLI | plugin | a | E
+megasoot/SecCrypt | plugin | a | E
+thistleclaw/exteragram-audio-quality-chip | plugin | a | E
+Delliaf/exteraGram-chat-export-ai | plugin | a | E
+Ovolsan/Chat-tags | plugin | a | L
+van1lLove/pixel-eyes | plugin | a | EY
+lanyuanshi/bubble-glass | plugin | a | L
+ForeverInLaw/otvetik | plugin | a | EY
+w9xeex/ayugram-layout-fix | plugin | a | Y
+shareui/better-search | plugin | a | EY
+ThreepleS/exteragram-chat-stats | plugin | a | E | | TalkMetrics
+ThreepleS/exteragram-font-changer | plugin | a | E
+koresent/tg-plugins | plugin | a | E | | koresent plugins
+Quenby03/exteragram-voice-to-text | plugin | a | E
+J3R0M3FXM/TenseiGram-Plugins | plugin | a | T
+kochkaev/MAX2exteraGram | plugin | a | E
+v1ed/AI-summarize-exteragram-plugin | plugin | a | E
+KissaPlugins/Kissa-Translator | plugin | a | E
+DedyaSergey/Chat-Stats-Plugin | plugin | a | EY
+jlourcey/Forward-Plus | plugin | a | EY
+stxlvn/exteragram-av1-sw-decoder | plugin | a | E
