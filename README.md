@@ -30,9 +30,9 @@ The plugin tables show a selection. The full list is in the [catalog](https://ma
 | Name | Stars | Platforms | About |
 |---|--:|---|---|
 | [Telegram Desktop](https://github.com/telegramdesktop/tdesktop) | 33953 | Windows, macOS, Linux | The official desktop client. Most desktop mods are built on it. |
-| [Telegram for Android](https://github.com/TelegramMessenger/Telegram-Android) | 30750 | Android | The official Android app. Most Android mods are built on it. |
+| [Telegram for Android](https://github.com/TelegramMessenger/Telegram-Android) | 30751 | Android | The official Android app. Most Android mods are built on it. |
 | [Telegram for iOS](https://github.com/TelegramMessenger/Telegram-iOS) | 9669 | iOS | The official iPhone and iPad app. |
-| [Telegram X](https://github.com/TGX-Android/Telegram-X) | 6360 | Android | The official alternative client for Android, built on TDLib. |
+| [Telegram X](https://github.com/TGX-Android/Telegram-X) | 6359 | Android | The official alternative client for Android, built on TDLib. |
 | [Unigram](https://github.com/TelegramMessenger/Unigram) | 5637 | Windows | The official client made for Windows. |
 | [Telegram Web A](https://github.com/Ajaxy/telegram-tt) | 3678 | Web | The official web client, version A. |
 | [Telegram Web K](https://github.com/morethanwords/tweb) | 2765 | Web | The official web client, version K. |
@@ -46,7 +46,7 @@ The plugin tables show a selection. The full list is in the [catalog](https://ma
 | [Nagram](https://github.com/NextAlone/Nagram) | 3746 | Android | Based on NekoX: message merging, forced copy, quick replies and many small options. |
 | [AyuGram for Android](https://github.com/AyuGram/AyuGram4A) ⚠️ | 2165 | Android | An exteraGram fork with ghost mode and saved message history. The public source code is from 2023, new builds come out in the project's channel. |
 | [exteraGram](https://github.com/exteraSquad/exteraGram) | 2075 | Android | Python plugins, Material You themes, icon packs and many interface options. The lite build has no plugins. |
-| [Forkgram](https://github.com/forkgram/TelegramAndroid) | 1709 | Android | The official app with dozens of small additions, such as forwarding without the author and unlimited pinned chats. |
+| [Forkgram](https://github.com/forkgram/TelegramAndroid) | 1710 | Android | The official app with dozens of small additions, such as forwarding without the author and unlimited pinned chats. |
 | [Cherrygram](https://github.com/arsLan4k1390/Cherrygram) | 1553 | Android | A third-party client with a small set of useful changes, also published on Google Play. |
 | [NagramXF](https://github.com/Keeperorowner/NagramXF) ⚠️ | 1311 | Android | A NagramX fork that includes most features of exteraGram and AyuGram. |
 | [Monogram](https://github.com/monogram-android/monogram) | 1029 | Android | A native client in Kotlin and Material 3 with its own MTProto library in Rust. In active development. |
@@ -176,7 +176,7 @@ The plugin tables show a selection. The full list is in the [catalog](https://ma
 
 | Name | Stars | Platforms | About |
 |---|--:|---|---|
-| [Nicegram for iOS](https://github.com/nicegram/Nicegram-iOS) | 732 | iOS | An independent client with its own extra features for iPhone. |
+| [Nicegram for iOS](https://github.com/nicegram/Nicegram-iOS) | 733 | iOS | An independent client with its own extra features for iPhone. |
 | [Swiftgram](https://github.com/Swiftgram/Telegram-iOS) | 636 | iOS | An iOS fork with extra features from the original creator of Nicegram. Available in the App Store. |
 | [Nagram for iOS](https://github.com/NextAlone/Nagram-iOS) | 168 | iOS | Nagram for iPhone, based on the official app. |
 | [BetterTG](https://github.com/levochkaa/BetterTG) | 97 | iOS | Telegram client for iOS |
@@ -270,7 +270,7 @@ The plugin tables show a selection. The full list is in the [catalog](https://ma
 
 | Name | Stars | Platforms | About |
 |---|--:|---|---|
-| [Telegram-Media-Downloader](https://github.com/Neet-Nestor/Telegram-Media-Downloader) ⚠️ | 7130 | Web | A user script that downloads photos and videos in Telegram Web, even where saving is restricted. |
+| [Telegram-Media-Downloader](https://github.com/Neet-Nestor/Telegram-Media-Downloader) ⚠️ | 7131 | Web | A user script that downloads photos and videos in Telegram Web, even where saving is restricted. |
 | [TMoe](https://github.com/cinit/TMoe) | 1426 | Android | An Xposed module for several third-party clients, set up inside the app. |
 | [Re-Telegram](https://github.com/Nep-Timeline/Re-Telegram) ⚠️ | 668 | Android | An Xposed module: keeps deleted messages, removes ads, hides stories. |
 | [Killergram](https://github.com/shatyuka/Killergram) ⚠️ | 594 | Android | An Xposed module that removes sponsored messages and allows saving from restricted chats. |

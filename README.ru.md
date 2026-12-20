@@ -30,9 +30,9 @@
 | Название | Звёзды | Платформы | Описание |
 |---|--:|---|---|
 | [Telegram Desktop](https://github.com/telegramdesktop/tdesktop) | 33953 | Windows, macOS, Linux | Официальный клиент для компьютера. На нём основано большинство десктопных модов. |
-| [Telegram for Android](https://github.com/TelegramMessenger/Telegram-Android) | 30750 | Android | Официальное приложение для Android. На нём основано большинство модов. |
+| [Telegram for Android](https://github.com/TelegramMessenger/Telegram-Android) | 30751 | Android | Официальное приложение для Android. На нём основано большинство модов. |
 | [Telegram for iOS](https://github.com/TelegramMessenger/Telegram-iOS) | 9669 | iOS | Официальное приложение для iPhone и iPad. |
-| [Telegram X](https://github.com/TGX-Android/Telegram-X) | 6360 | Android | Официальный альтернативный клиент для Android на библиотеке TDLib. |
+| [Telegram X](https://github.com/TGX-Android/Telegram-X) | 6359 | Android | Официальный альтернативный клиент для Android на библиотеке TDLib. |
 | [Unigram](https://github.com/TelegramMessenger/Unigram) | 5637 | Windows | Официальный клиент, сделанный специально для Windows. |
 | [Telegram Web A](https://github.com/Ajaxy/telegram-tt) | 3678 | Web | Официальный веб-клиент, версия A. |
 | [Telegram Web K](https://github.com/morethanwords/tweb) | 2765 | Web | Официальный веб-клиент, версия K. |
@@ -46,7 +46,7 @@
 | [Nagram](https://github.com/NextAlone/Nagram) | 3746 | Android | Основан на NekoX: объединение сообщений, принудительное копирование, быстрые ответы и много мелких настроек. |
 | [AyuGram for Android](https://github.com/AyuGram/AyuGram4A) ⚠️ | 2165 | Android | Форк exteraGram с режимом призрака и историей сообщений. Открытый код остался от 2023 года, новые сборки выходят в канале проекта. |
 | [exteraGram](https://github.com/exteraSquad/exteraGram) | 2075 | Android | Плагины на Python, темы Material You, наборы иконок и много настроек интерфейса. В сборке lite плагинов нет. |
-| [Forkgram](https://github.com/forkgram/TelegramAndroid) | 1709 | Android | Официальное приложение с десятками мелких дополнений: пересылка без автора, закреплённые чаты без лимита и другое. |
+| [Forkgram](https://github.com/forkgram/TelegramAndroid) | 1710 | Android | Официальное приложение с десятками мелких дополнений: пересылка без автора, закреплённые чаты без лимита и другое. |
 | [Cherrygram](https://github.com/arsLan4k1390/Cherrygram) | 1553 | Android | Сторонний клиент с небольшим набором полезных изменений, есть и в Google Play. |
 | [NagramXF](https://github.com/Keeperorowner/NagramXF) ⚠️ | 1311 | Android | Форк NagramX, который включает большинство функций exteraGram и AyuGram. |
 | [Monogram](https://github.com/monogram-android/monogram) | 1029 | Android | Нативный клиент на Kotlin и Material 3 со своей библиотекой MTProto на Rust. В активной разработке. |
@@ -176,7 +176,7 @@
 
 | Название | Звёзды | Платформы | Описание |
 |---|--:|---|---|
-| [Nicegram for iOS](https://github.com/nicegram/Nicegram-iOS) | 732 | iOS | Самостоятельный клиент для iPhone со своими дополнительными функциями. |
+| [Nicegram for iOS](https://github.com/nicegram/Nicegram-iOS) | 733 | iOS | Самостоятельный клиент для iPhone со своими дополнительными функциями. |
 | [Swiftgram](https://github.com/Swiftgram/Telegram-iOS) | 636 | iOS | Форк для iOS с дополнительными функциями от создателя Nicegram. Есть в App Store. |
 | [Nagram for iOS](https://github.com/NextAlone/Nagram-iOS) | 168 | iOS | Nagram для iPhone на основе официального приложения. |
 | [BetterTG](https://github.com/levochkaa/BetterTG) | 97 | iOS | Telegram client for iOS |
@@ -270,7 +270,7 @@
 
 | Название | Звёзды | Платформы | Описание |
 |---|--:|---|---|
-| [Telegram-Media-Downloader](https://github.com/Neet-Nestor/Telegram-Media-Downloader) ⚠️ | 7130 | Web | Скрипт для Telegram Web, который скачивает фото и видео даже там, где это запрещено. |
+| [Telegram-Media-Downloader](https://github.com/Neet-Nestor/Telegram-Media-Downloader) ⚠️ | 7131 | Web | Скрипт для Telegram Web, который скачивает фото и видео даже там, где это запрещено. |
 | [TMoe](https://github.com/cinit/TMoe) | 1426 | Android | Модуль Xposed для нескольких сторонних клиентов, настраивается прямо в приложении. |
 | [Re-Telegram](https://github.com/Nep-Timeline/Re-Telegram) ⚠️ | 668 | Android | Модуль Xposed: сохраняет удалённые сообщения, убирает рекламу, скрывает истории. |
 | [Killergram](https://github.com/shatyuka/Killergram) ⚠️ | 594 | Android | Модуль Xposed: убирает рекламные сообщения и разрешает сохранять из защищённых чатов. |
