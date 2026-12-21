@@ -29,54 +29,54 @@
 
 | Название | Звёзды | Платформы | Описание |
 |---|--:|---|---|
-| [Telegram Desktop](https://github.com/telegramdesktop/tdesktop) | 33953 | Windows, macOS, Linux | Официальный клиент для компьютера. На нём основано большинство десктопных модов. |
-| [Telegram for Android](https://github.com/TelegramMessenger/Telegram-Android) | 30751 | Android | Официальное приложение для Android. На нём основано большинство модов. |
-| [Telegram for iOS](https://github.com/TelegramMessenger/Telegram-iOS) | 9669 | iOS | Официальное приложение для iPhone и iPad. |
-| [Telegram X](https://github.com/TGX-Android/Telegram-X) | 6359 | Android | Официальный альтернативный клиент для Android на библиотеке TDLib. |
-| [Unigram](https://github.com/TelegramMessenger/Unigram) | 5637 | Windows | Официальный клиент, сделанный специально для Windows. |
-| [Telegram Web A](https://github.com/Ajaxy/telegram-tt) | 3678 | Web | Официальный веб-клиент, версия A. |
+| [Telegram Desktop](https://github.com/telegramdesktop/tdesktop) | 33966 | Windows, macOS, Linux | Официальный клиент для компьютера. На нём основано большинство десктопных модов. |
+| [Telegram for Android](https://github.com/TelegramMessenger/Telegram-Android) | 30764 | Android | Официальное приложение для Android. На нём основано большинство модов. |
+| [Telegram for iOS](https://github.com/TelegramMessenger/Telegram-iOS) | 9674 | iOS | Официальное приложение для iPhone и iPad. |
+| [Telegram X](https://github.com/TGX-Android/Telegram-X) | 6365 | Android | Официальный альтернативный клиент для Android на библиотеке TDLib. |
+| [Unigram](https://github.com/TelegramMessenger/Unigram) | 5641 | Windows | Официальный клиент, сделанный специально для Windows. |
+| [Telegram Web A](https://github.com/Ajaxy/telegram-tt) | 3681 | Web | Официальный веб-клиент, версия A. |
 | [Telegram Web K](https://github.com/morethanwords/tweb) | 2765 | Web | Официальный веб-клиент, версия K. |
-| [Telegram for macOS](https://github.com/TelegramMessenger/telegram-macos) | 236 | macOS | Официальный нативный клиент для Mac. |
+| [Telegram for macOS](https://github.com/TelegramMessenger/telegram-macos) | 238 | macOS | Официальный нативный клиент для Mac. |
 
 ### Android
 
 | Название | Звёзды | Платформы | Описание |
 |---|--:|---|---|
-| [Nekogram](https://github.com/Nekogram/Nekogram) 🚨 ⚠️ | 4146 | Android | Небольшой набор дополнительных функций. Весной 2026 года исследователи нашли, что готовые сборки отправляли номера телефонов боту разработчика. Автор это признал и заявил, что номера не хранились. |
-| [Nagram](https://github.com/NextAlone/Nagram) | 3746 | Android | Основан на NekoX: объединение сообщений, принудительное копирование, быстрые ответы и много мелких настроек. |
-| [AyuGram for Android](https://github.com/AyuGram/AyuGram4A) ⚠️ | 2165 | Android | Форк exteraGram с режимом призрака и историей сообщений. Открытый код остался от 2023 года, новые сборки выходят в канале проекта. |
-| [exteraGram](https://github.com/exteraSquad/exteraGram) | 2075 | Android | Плагины на Python, темы Material You, наборы иконок и много настроек интерфейса. В сборке lite плагинов нет. |
-| [Forkgram](https://github.com/forkgram/TelegramAndroid) | 1710 | Android | Официальное приложение с десятками мелких дополнений: пересылка без автора, закреплённые чаты без лимита и другое. |
-| [Cherrygram](https://github.com/arsLan4k1390/Cherrygram) | 1553 | Android | Сторонний клиент с небольшим набором полезных изменений, есть и в Google Play. |
-| [NagramXF](https://github.com/Keeperorowner/NagramXF) ⚠️ | 1311 | Android | Форк NagramX, который включает большинство функций exteraGram и AyuGram. |
-| [Monogram](https://github.com/monogram-android/monogram) | 1029 | Android | Нативный клиент на Kotlin и Material 3 со своей библиотекой MTProto на Rust. В активной разработке. |
+| [Nekogram](https://github.com/Nekogram/Nekogram) 🚨 ⚠️ | 4149 | Android | Небольшой набор дополнительных функций. Весной 2026 года исследователи нашли, что готовые сборки отправляли номера телефонов боту разработчика. Автор это признал и заявил, что номера не хранились. |
+| [Nagram](https://github.com/NextAlone/Nagram) | 3745 | Android | Основан на NekoX: объединение сообщений, принудительное копирование, быстрые ответы и много мелких настроек. |
+| [AyuGram for Android](https://github.com/AyuGram/AyuGram4A) ⚠️ | 2163 | Android | Форк exteraGram с режимом призрака и историей сообщений. Открытый код остался от 2023 года, новые сборки выходят в канале проекта. |
+| [exteraGram](https://github.com/exteraSquad/exteraGram) | 2076 | Android | Плагины на Python, темы Material You, наборы иконок и много настроек интерфейса. В сборке lite плагинов нет. |
+| [Forkgram](https://github.com/forkgram/TelegramAndroid) | 1712 | Android | Официальное приложение с десятками мелких дополнений: пересылка без автора, закреплённые чаты без лимита и другое. |
+| [Cherrygram](https://github.com/arsLan4k1390/Cherrygram) | 1551 | Android | Сторонний клиент с небольшим набором полезных изменений, есть и в Google Play. |
+| [NagramXF](https://github.com/Keeperorowner/NagramXF) ⚠️ | 1313 | Android | Форк NagramX, который включает большинство функций exteraGram и AyuGram. |
+| [Monogram](https://github.com/monogram-android/monogram) | 1030 | Android | Нативный клиент на Kotlin и Material 3 со своей библиотекой MTProto на Rust. В активной разработке. |
 | [Nullgram](https://github.com/qwq233/Nullgram) | 760 | Android | Бесплатный сторонний клиент на основе официального приложения. Разработчики обещают не рассылать в нём свою рекламу. |
 | [Telegraher](https://github.com/nikitasius/Telegraher) ⚠️ | 751 | Android | Сохраняет удалённые собеседниками сообщения и снимает ограничения официального приложения. |
-| [Partisan Telegram](https://github.com/wrwrabbit/Partisan-Telegram-Android) | 700 | Android | Второй, ложный код-пароль удаляет выбранные чаты, выходит из аккаунта и отправляет сигнал SOS. |
-| [Mercurygram](https://github.com/Mercurygram/Mercurygram) | 680 | Android | Форк без сервисов Google, который следует за новыми версиями Telegram. |
-| [exteraless](https://github.com/exteraless/exteraless) | 660 | Android | Запускает плагины exteraGram и спрашивает разрешения для каждого. Основан на NagramX. |
+| [Partisan Telegram](https://github.com/wrwrabbit/Partisan-Telegram-Android) | 701 | Android | Второй, ложный код-пароль удаляет выбранные чаты, выходит из аккаунта и отправляет сигнал SOS. |
+| [Mercurygram](https://github.com/Mercurygram/Mercurygram) | 681 | Android | Форк без сервисов Google, который следует за новыми версиями Telegram. |
+| [exteraless](https://github.com/exteraless/exteraless) | 662 | Android | Запускает плагины exteraGram и спрашивает разрешения для каждого. Основан на NagramX. |
 | [Momogram](https://github.com/im030/Momogram) | 606 | Android | Хочет стать преемником NekoX: дополнительные переводчики, в том числе локальные, антиспам и много настроек. |
-| [Nicegram for Android](https://github.com/nicegram/Nicegram-Android) | 452 | Android | Версия Nicegram для Android. |
+| [Nicegram for Android](https://github.com/nicegram/Nicegram-Android) | 453 | Android | Версия Nicegram для Android. |
 | [OctoGram](https://github.com/OctoGramApp/OctoGram) | 437 | Android | Открытый клиент для Android, есть и в Google Play. |
-| [entinyGram](https://github.com/entinyGram/android) ⚠️ | 222 | Android | Режим призрака, сохранение удалённых сообщений и контента из защищённых чатов, перевод и свои ИИ-сервисы. |
-| [moeGramX](https://github.com/moeCrafters/moeGramX) | 177 | Android | Форк Telegram X с менеджером загрузок, настройками прокси, своим порядком меню и размером стикеров. |
-| [Nagram X Turbo](https://github.com/temporaryna/NagramXTurbo) | 172 | Android | Nagram X Turbo — a fork of the Nagram X Telegram client for Android with bug fixes and UX tweaks. Separate app, installs alongside Nagram X. |
+| [entinyGram](https://github.com/entinyGram/android) ⚠️ | 223 | Android | Режим призрака, сохранение удалённых сообщений и контента из защищённых чатов, перевод и свои ИИ-сервисы. |
+| [moeGramX](https://github.com/moeCrafters/moeGramX) | 178 | Android | Форк Telegram X с менеджером загрузок, настройками прокси, своим порядком меню и размером стикеров. |
+| [Nagram X Turbo](https://github.com/temporaryna/NagramXTurbo) | 173 | Android | Nagram X Turbo — a fork of the Nagram X Telegram client for Android with bug fixes and UX tweaks. Separate app, installs alongside Nagram X. |
 | [Mategram](https://github.com/MG-Devs-Team/Mategram) | 108 | Android | Mategram is an unofficial Telegram client built with Kotlin, utilizing Jetpack Compose and Material 3 design. |
 | [Forkgram Classic](https://github.com/forkgram/forkgram-classic) | 90 | Android | Форк Telegram для Android. |
 | [NimarkoGram](https://github.com/Ettacent/NimarkoGram) | 90 | Android | Open-source, unofficial Telegram client for Android with advanced customization, media tools and plugin support. |
 | [Hortay](https://github.com/LyoSU/hortay-android) | 90 | Android | Read Telegram channels as one feed. Android, TDLib + Jetpack Compose. No analytics, no ads. |
-| [NekoX](https://github.com/NekoX-Dev/NekoX) | 64 | Android | Проект, на котором основан Nagram. |
-| [Pingogram](https://github.com/kyra-labs/pingogram-android) | 63 | Android | Pingogram: a fast, private client for your Telegram account in Material 3 Expressive design. Kotlin, Jetpack Compose and TDLib. No ads, no analytics. Unofficial, not affiliated with Telegram. GPL-3.0. |
+| [Pingogram](https://github.com/kyra-labs/pingogram-android) | 67 | Android | Pingogram: a fast, private client for your Telegram account in Material 3 Expressive design. Kotlin, Jetpack Compose and TDLib. No ads, no analytics. Unofficial, not affiliated with Telegram. GPL-3.0. |
+| [NekoX](https://github.com/NekoX-Dev/NekoX) | 63 | Android | Проект, на котором основан Nagram. |
 | [Telegram (xiaobaiweinuli build)](https://github.com/xiaobaiweinuli/Telegram) | 59 | Android | Форк Telegram для Android. |
 | [AstraGram](https://github.com/FoxCoderGit/AstraGram) | 56 | Android | Android messaging client with optional media, plugin and release-management tools |
 | [AyuGramX](https://github.com/AyuGram/AyuGramX) | 46 | Android | Just an moeGramX based client with ToS breaking features in mind. |
-| [TenseiGram](https://github.com/Koustubh12345/TenseiGram) ⚠️ | 42 | Android | TenSeiGram - A third-party Telegram client for Android with useful modifications and extra features. |
+| [TenseiGram](https://github.com/Koustubh12345/TenseiGram) ⚠️ | 43 | Android | TenSeiGram - A third-party Telegram client for Android with useful modifications and extra features. |
 | [pixelGram](https://github.com/JettaXP/pixelGram-android) | 40 | Android | A Telegram client for Android written from scratch in Kotlin and Jetpack Compose with Material 3 Expressive, built on TDLib. |
+| [MirrlyGram](https://github.com/MirrlyDev/MirrlyGram) ⚠️ | 37 | Android | Open-source Android Telegram client with embedded Rust proxy core (mirrlyengine: SOCKS5, MTProto FakeTLS, Cloudflare Anycast/Workers), local edit history, notes, and Yandex Maps |
 | [PrimeGram](https://github.com/Primeevokak/PrimeGram) | 35 | Android | PrimeGram - клиент телеграмма с определёнными модификациями для улучшения качества соединения. на основе TgWs by Flowseal, содержит возможность установки плагинов совместим с ExteraGram. обладает более расширенным список библиотек… |
-| [MirrlyGram](https://github.com/joycecurcirt539-dot/MirrlyGram) ⚠️ | 33 | Android | Open-source Android Telegram client with embedded Rust proxy core (mirrlyengine: SOCKS5, MTProto FakeTLS, Cloudflare Anycast/Workers), local edit history, notes, and Yandex Maps |
 | [NullcoreGram](https://github.com/NullCoreDeveloper/NullcoreGram) ⚠️ | 30 | Android | Форк Telegram для Android на базе фич AyuGram и Nagram с встроенной поддержкой WebProxy, ротации прокси и обхода VPN. |
 | [Finegram](https://github.com/Th3Nekit/Finegram) ⚠️ | 28 | Android | Finegram — клиент Telegram для Android на базе Cherrygram. Плагины, обход блокировок и настройки оформления. |
-| [owpengram for Android](https://github.com/owpengram/owpengram-android-client) | 27 | Android | A Telegram for Android fork with multi-server support — connect to any compatible self-hosted MTProto server. |
+| [owpengram for Android](https://github.com/owpengram/owpengram-android-client) | 28 | Android | A Telegram for Android fork with multi-server support — connect to any compatible self-hosted MTProto server. |
 | [Milliygram](https://github.com/professorDeveloper/Milliygram) | 24 | Android | Форк Telegram для Android. |
 | [re-extera](https://github.com/fossSquad/re-extera) ⚠️ | 24 | Android | AyuGram features port for exteraGram |
 | [SereinGram for Android](https://github.com/eltavine/SereinGram-Android) ⚠️ | 20 | Android | Форк Telegram для Android. |
@@ -89,15 +89,15 @@
 | [WPgram](https://github.com/zhenyaarcher-a11y/WPgram) | 15 | Android | Metro UI Telegram client |
 | [Ayuless](https://github.com/SU4G3/Ayuless) ⚠️ | 14 | Android | Open-source unofficial Telegram client for Android: ghost mode, anti-delete, edit history, message filters and UnifiedPush. No Google Play Services or Firebase. |
 | [NagramNX](https://github.com/thesv4k/NagramNX) ⚠️ | 14 | Android | Telegram для Android с встроенным Flowseal TG-WS-Proxy, Sing-box (VLESS Reality/gRPC/WS/HTTPUpgrade, Trojan) и умным автопереключением прокси. |
-| [YATGram](https://github.com/et-ness/YATGram) | 13 | Android | Fork of forkgram/TelegramAndroid with my changes |
+| [YATGram](https://github.com/et-ness/YATGram) | 14 | Android | Fork of forkgram/TelegramAndroid with my changes |
 | [telegram-wsp](https://github.com/Regstar2/telegram-wsp) | 12 | Android | Неофициальный форк Telegram для Android со встроенным TgWsProxy, минимальными изменениями upstream и автоматизированными подписанными релизами. |
 | [Dmgram](https://github.com/hugecatdev/Dmgram) | 12 | Android | Telegram client based on official Android sources |
 | [Nullgram (Flutter)](https://github.com/dima-xd/nullgram) | 11 | Android | Custom Telegram client built from scratch in Flutter - clean, fast, and free from ads, Premium, and NFT scam. Currently for Android only. |
 | [MoltenGram](https://github.com/AltSquad/MoltenGram) ⚠️ | 10 | Android | Форк Telegram для Android. |
 | [NagramXF-Stealth](https://github.com/BercX/NagramXF-Stealth) | 10 | Android | NagramXF rebranded to look like stock Telegram. Auto-built on every upstream release. |
+| [XGram](https://github.com/fahadalijaved/XGram) | 10 | Android | Unofficial Telegram client for Android, built on Telegram X. Free, no ads. |
 | [Elitegram](https://github.com/SkyBotsDeveloper/Elitegram) ⚠️ | 9 | Android | Open-source Telegram client focused on privacy controls, customization, and power-user features. |
 | [Nekogram (risin42 build)](https://github.com/risin42/Nekogram) | 9 | Android | A Clean Cat. |
-| [XGram](https://github.com/fahadalijaved/XGram) | 9 | Android | Unofficial Telegram client for Android, built on Telegram X. Free, no ads. |
 | [TelegramYou](https://github.com/TemaSil/TelegramYou) | 9 | Android | Telegram client with Material 3 Expressive |
 | [Glassgram](https://github.com/shashachkaaa/Glassgram) ⚠️ | 8 | Android | Форк Telegram для Android. |
 | [ZaStoGram](https://github.com/zapret-discordyoutube/ZaStoGram) ⚠️ | 8 | Android | ZaStoGram — форк Telegram для Android с MTProxy FakeTLS, нативным WSS-транспортом, защитой приватности и обновлениями из Forgejo. — Read-only mirror of https://script.google.com/macros/s/AKfycbzcEPk67WW6fYC0vPVm397QyDFHd4m-SrfKDBnfvG8jAD-n… |
@@ -121,36 +121,36 @@
 
 | Название | Звёзды | Платформы | Описание |
 |---|--:|---|---|
-| [AyuGram Desktop](https://github.com/AyuGram/AyuGramDesktop) ⚠️ | 7744 | Windows, macOS, Linux | Режим призрака, история и защита от удаления сообщений, режим стримера, свои шрифты и переводчик. |
+| [AyuGram Desktop](https://github.com/AyuGram/AyuGramDesktop) ⚠️ | 7749 | Windows, macOS, Linux | Режим призрака, история и защита от удаления сообщений, режим стримера, свои шрифты и переводчик. |
 | [64Gram](https://github.com/TDesktop-x64/tdesktop) | 3077 | Windows, macOS, Linux | Telegram Desktop с небольшими дополнениями. Начинался как 64-битная сборка для Windows. |
 | [Kotatogram](https://github.com/kotatogram/kotatogram-desktop) | 1392 | Windows, macOS, Linux | Локальные папки, пересылка сразу в несколько чатов, свои шрифты и компактный список чатов. |
-| [materialgram](https://github.com/kukuruzka165/materialgram) | 1228 | Windows, macOS, Linux | Telegram Desktop с иконками Material, шрифтом Google Sans и собственной цветной темой. |
+| [materialgram](https://github.com/kukuruzka165/materialgram) | 1229 | Windows, macOS, Linux | Telegram Desktop с иконками Material, шрифтом Google Sans и собственной цветной темой. |
 | [Paper Plane](https://github.com/paper-plane-developers/paper-plane) | 1069 | Linux | Клиент для Linux в стиле GNOME с несколькими аккаунтами. Поддерживает не все функции. |
 | [Forkgram Desktop](https://github.com/forkgram/tdesktop) | 672 | Windows, macOS, Linux | Telegram Desktop со множеством мелких настроек, например квадратными аватарками. |
 | [Nagram Qt](https://github.com/NextAlone/Nagram-Qt) | 375 | Windows, macOS, Linux | Nagram для компьютера на основе Telegram Desktop. |
 | [teleMirror](https://github.com/ircfspace/teleMirror) | 353 | Windows, macOS, Linux | A simple desktop client for viewing Telegram channels, specifically designed for complex filtering environments like Iran |
-| [AstraGram Desktop](https://github.com/Kindness-Net/AstraGram-Desktop) | 336 | Windows, macOS, Linux | На основе AyuGram: прозрачный фон окна, плеер с обложками и секретные чаты на компьютере. |
+| [AstraGram Desktop](https://github.com/Kindness-Net/AstraGram-Desktop) | 339 | Windows, macOS, Linux | На основе AyuGram: прозрачный фон окна, плеер с обложками и секретные чаты на компьютере. |
 | [Telegreat](https://github.com/Sea-n/tdesktop) | 279 | Windows, macOS, Linux | Unofficial Telegreat Messaging app |
-| [FAgram Desktop](https://github.com/fagramdesktop/fadesktop) | 212 | Windows, macOS, Linux | Продолжает закрытый FAgram Desktop от FajoX1. |
+| [FAgram Desktop](https://github.com/fagramdesktop/fadesktop) | 211 | Windows, macOS, Linux | Продолжает закрытый FAgram Desktop от FajoX1. |
 | [freshGram](https://github.com/Snowy-Fluffy/freshGram) ⚠️ | 188 | Windows, Linux | Всё из AyuGram Desktop и materialgram, а ещё плагины в песочнице и секретные чаты. |
-| [Quill](https://github.com/shinycake/quill) | 142 | Windows, macOS, Linux | Клиент, написанный с нуля на Rust, без браузерного движка. Пока бета. |
-| [exDesktop](https://github.com/metawka/exDesktop) ⚠️ | 132 | Windows, macOS, Linux | Material Design 3, наборы иконок, режим стримера, плагины и функции из exteraGram и AyuGram. |
-| [Oxigram](https://github.com/Timon2306/oxigram) ⚠️ | 89 | Windows, macOS, Linux | Нативный клиент на Rust, который занимает несколько десятков мегабайт памяти. |
+| [Quill](https://github.com/shinycake/quill) | 143 | Windows, macOS, Linux | Клиент, написанный с нуля на Rust, без браузерного движка. Пока бета. |
+| [exDesktop](https://github.com/metawka/exDesktop) ⚠️ | 134 | Windows, macOS, Linux | Material Design 3, наборы иконок, режим стримера, плагины и функции из exteraGram и AyuGram. |
+| [Oxigram](https://github.com/Timon2306/oxigram) ⚠️ | 90 | Windows, macOS, Linux | Нативный клиент на Rust, который занимает несколько десятков мегабайт памяти. |
 | [Nicegram Desktop](https://github.com/nicegram/nicegram-desktop) | 84 | Windows, macOS, Linux | Nicegram для компьютера на основе Telegram Desktop. |
 | [Telegacy](https://github.com/N3xtery/Telegacy) | 82 | Windows | Работает на старых Windows: от NT 3.51 и 95 до XP. |
 | [SereinGram](https://github.com/eltavine/SereinGram) ⚠️ | 63 | Windows, macOS, Linux | Режим призрака, история сообщений, фильтры, перевод и ИИ-сервисы на выбор. Все дополнения сначала выключены. |
 | [Tele Desktop](https://github.com/gettele/desktop) ⚠️ | 57 | Windows, macOS, Linux | a telegram desktop fork, kept as a queue of patches on top of upstream releases and built automatically |
-| [AyuGram Desktop (Bush2021 build)](https://github.com/Bush2021/ayugram) ⚠️ | 54 | Windows, macOS | Personal AyuGram Desktop fork with frequent upstream updates and some additional features. |
 | [yukigram](https://github.com/yukigram/yukigram) | 54 | Linux | unofficial patch-based Telegram Desktop fork |
+| [AyuGram Desktop (Bush2021 build)](https://github.com/Bush2021/ayugram) ⚠️ | 53 | Windows, macOS | Personal AyuGram Desktop fork with frequent upstream updates and some additional features. |
+| [MawGram](https://github.com/mawwki/MawGram) | 50 | Windows, Linux | MawGram — custom Telegram Desktop fork (exDesktop based) |
 | [tdx](https://github.com/telegramdesktop/tdx) | 50 | Windows, macOS, Linux | Telegram Desktop over TDLib (fork) |
-| [MawGram](https://github.com/mawwki/MawGram) | 49 | Windows, Linux | MawGram — custom Telegram Desktop fork (exDesktop based) |
 | [NFGram](https://github.com/frknkrc44/NFGram) | 35 | Windows | Fork of 64Gram (unofficial Telegram Desktop) WIP |
 | [Ombra Chat](https://github.com/ombra-chat/ombra-chat) | 25 | Linux | Privacy-boosted Telegram desktop client with OpenPGP layer |
 | [FinchGram](https://github.com/FinchGram/FinchGram) | 23 | macOS | An unofficial, open-source Telegram desktop client with superpowers, built with Rust, Slint and TDLib. macOS (Apple silicon) first. |
-| [Nagram for macOS](https://github.com/NextAlone/Nagram-macOS) ⚠️ | 22 | macOS | Функции Nagram в нативном клиенте для Mac. |
+| [Nagram for macOS](https://github.com/NextAlone/Nagram-macOS) ⚠️ | 23 | macOS | Функции Nagram в нативном клиенте для Mac. |
 | [AyuGram Desktop PLEngine](https://github.com/MrCheatEugene/AyuGramDesktop-PLEngine) ⚠️ | 20 | Windows | Форк Telegram Desktop. |
+| [Telegram Adwaita](https://github.com/mrcook1e-ai/telegram-adwaita) | 19 | Linux | Fast native Linux Telegram client in Rust, GTK 4 & Libadwaita (TDLib 1.8.61, 90–120 FPS, pure-Rust TGS stickers, WebKitGTK 6.0 Mini Apps) |
 | [Hushh](https://github.com/macneil78/Hushh) | 19 | macOS | No noise in your Telegram. A calm, native macOS client. |
-| [Telegram Adwaita](https://github.com/mrcook1e-ai/telegram-adwaita) | 18 | Linux | Fast native Linux Telegram client in Rust, GTK 4 & Libadwaita (TDLib 1.8.61, 90–120 FPS, pure-Rust TGS stickers, WebKitGTK 6.0 Mini Apps) |
 | [TAccess](https://github.com/mlapps88/t-access-accessible-telegram-client) | 18 | Windows | “TAccess is a fully accessible, portable Telegram client for Windows optimized for efficiency with screen readers. Features a friendly interface, global search, and extensive keyboard shortcuts.” |
 | [HorusGram-Desktop](https://github.com/plshours/HorusGram-Desktop) | 16 | Windows, Linux | Telegram-клиент с музыкальным плеером, редактором кода с ИИ и полной кастомизацией |
 | [owpengram Desktop](https://github.com/owpengram/owpengram-desktop-client) | 15 | Windows, macOS, Linux | A Telegram Desktop fork with multi-server support — connect to any compatible self-hosted MTProto server. |
@@ -164,9 +164,9 @@
 | [telefly](https://github.com/xndrpr/telefly) | 9 | Windows, macOS, Linux | A cross-platform third-party desktop client for Telegram built with Electron, React, TypeScript, and Vite. |
 | [guidegram](https://github.com/guidegram/guidegram) ⚠️ | 9 | Windows, macOS, Linux | Next-gen portable Telegram client with unlimited multi-account, dedicated per-account proxy, hardware anti-fingerprint, parallel download accelerator & group analytics. |
 | [oxDesktop](https://github.com/nanodevmc/oxDesktop) ⚠️ | 8 | Windows, Linux | New client based for AyuGram & exDesktop and TDesktop |
-| [GhostgramPC](https://github.com/ichmagmaus111/GhostgramPC) ⚠️ | 8 | Windows, macOS | Ghostgram Desktop — privacy & automation fork of Telegram Desktop. Downloads & news: Telegram @ghostgram (t.me/ghostgram). Ghost mode, eternal online, saved deleted/edited messages, view-once capture, bypass restrictions, ad-block & more. |
 | [TelegArm](https://github.com/hamed7ir/TelegArm) | 8 | Windows | TelegArm — A pure-managed C# Telegram client |
 | [easygram](https://github.com/jawhien/easygram) | 8 | Windows | Accessible telegram client for Windows |
+| [GhostgramPC](https://github.com/ichmagmaus111/GhostgramPC) ⚠️ | 7 | Windows, macOS | Ghostgram Desktop — privacy & automation fork of Telegram Desktop. Downloads & news: Telegram @ghostgram (t.me/ghostgram). Ghost mode, eternal online, saved deleted/edited messages, view-once capture, bypass restrictions, ad-block & more. |
 | [AyuGram Desktop with Python plugins](https://github.com/ByeBye-Bym/AyuGramDesktop-Plagin) ⚠️ | 2 | Windows | Unofficial AyuGram Desktop fork with exteraGram Python plugins support (Windows 10/11) |
 | [fuckgram](https://github.com/fucksynth/fuckgram) ⚠️ | 2 | Windows, Linux | fuckgram is a telegram desktop client which supports plugins. |
 | [mollygram](https://github.com/mollykitten/mollygram) ⚠️ | 2 | Windows, macOS, Linux | desktop telegram client on flutter. same layout as the official one + liquid glass and the stuff it's missing |
@@ -178,10 +178,10 @@
 |---|--:|---|---|
 | [Nicegram for iOS](https://github.com/nicegram/Nicegram-iOS) | 733 | iOS | Самостоятельный клиент для iPhone со своими дополнительными функциями. |
 | [Swiftgram](https://github.com/Swiftgram/Telegram-iOS) | 636 | iOS | Форк для iOS с дополнительными функциями от создателя Nicegram. Есть в App Store. |
-| [Nagram for iOS](https://github.com/NextAlone/Nagram-iOS) | 168 | iOS | Nagram для iPhone на основе официального приложения. |
+| [Nagram for iOS](https://github.com/NextAlone/Nagram-iOS) | 166 | iOS | Nagram для iPhone на основе официального приложения. |
 | [BetterTG](https://github.com/levochkaa/BetterTG) | 97 | iOS | Telegram client for iOS |
 | [Ghostgram](https://github.com/ichmagmaus111/ghostgram) ⚠️ | 65 | iOS | Режим призрака, удалённые и изменённые сообщения, защита чатов, изменение голоса и встроенный VPN. |
-| [AyuGram for iOS (mapix3)](https://github.com/mapix3/AyuGram-iOS) ⚠️ | 58 | iOS | Неофициальный AyuGram для iPhone: режим призрака, история сообщений и сохранение из защищённых чатов. |
+| [AyuGram for iOS (mapix3)](https://github.com/mapix3/AyuGram-iOS) ⚠️ | 59 | iOS | Неофициальный AyuGram для iPhone: режим призрака, история сообщений и сохранение из защищённых чатов. |
 | [exteria](https://github.com/sqmrak/exteria) ⚠️ | 43 | iOS | telegram client for ios 5+ |
 | [AyuGram-Neo](https://github.com/oddmerge/AyuGram-Neo) ⚠️ | 39 | iOS | 👻 Telegram для iPhone, который не палит, что вы онлайн и прочитали сообщение. Режим призрака, сохранение удалённых и изменённых сообщений. Бесплатно, без рекламы, подписок и слежки. |
 | [Onegram](https://github.com/IllyaGIF/Onegram) | 31 | iOS | Unofficial Telegram client for legacy iOS, bringing modern Telegram features to iOS 4.3–10 |
@@ -198,7 +198,7 @@
 | Название | Звёзды | Платформы | Описание |
 |---|--:|---|---|
 | [Telegram React](https://github.com/evgeny-nadymov/telegram-react) | 2603 | Web | Experimental Telegram web client with tdlib, webassembly and react js under the hood |
-| [Clashgram](https://github.com/ajisth69/clashgram) ⚠️ | 146 | Web | Clashgram Web is an open-source, glassmorphic client with animated themes, emoji spoofing, live translation, a native voice changer, local AI voice-to-text, web calling, and an Experimental Suite for advanced protocol/caching control… |
+| [Clashgram](https://github.com/ajisth69/clashgram) ⚠️ | 147 | Web | Clashgram Web is an open-source, glassmorphic client with animated themes, emoji spoofing, live translation, a native voice changer, local AI voice-to-text, web calling, and an Experimental Suite for advanced protocol/caching control… |
 | [MPGram Web](https://github.com/shinovon/mpgram-web) | 120 | Web, Other | Lightweight telegram web client based on MadelineProto |
 | [tapkofon](https://github.com/D4n13l3k00/tapkofon) | 29 | Web, Other | Tapkofon - веб-клиент Telegram для тапиков |
 | [v-telegram](https://github.com/H2xDev/v-telegram) | 9 | Web | Клиент Telegram который представляет мессенджер в виде социальной сети ВКонтакте 2010-х годов. |
@@ -207,9 +207,9 @@
 
 | Название | Звёзды | Платформы | Описание |
 |---|--:|---|---|
-| [nchat](https://github.com/d99kris/nchat) | 2069 | macOS, Linux | Одно приложение в терминале для Telegram, WhatsApp и Signal. |
+| [nchat](https://github.com/d99kris/nchat) | 2070 | macOS, Linux | Одно приложение в терминале для Telegram, WhatsApp и Signal. |
 | [telega.el](https://github.com/zevlg/telega.el) | 1284 | Windows, macOS, Linux | Telegram внутри редактора Emacs. |
-| [tg](https://github.com/paul-nameless/tg) | 1208 | macOS, Linux | Клиент для терминала со своими командами, скриптами и прослушиванием голосовых. |
+| [tg](https://github.com/paul-nameless/tg) | 1209 | macOS, Linux | Клиент для терминала со своими командами, скриптами и прослушиванием голосовых. |
 | [tgt](https://github.com/FedericoBruzzone/tgt) | 1067 | Windows, macOS, Linux | Простой клиент для терминала, написан на Rust. |
 | [tele](https://github.com/sorokin-vladimir/tele) | 283 | Windows, macOS, Linux | Telegram client for the terminal: a keyboard-first TUI, background daemon and a CLI, written in Go |
 | [tlgr](https://github.com/tlgrcli/tlgr) | 205 | Windows, macOS, Linux | CLI for Telegram — agent-friendly, daemon-based, with webhook event push. |
@@ -232,7 +232,7 @@
 | Название | Звёзды | Платформы | Описание |
 |---|--:|---|---|
 | [Mithka](https://github.com/iebb/mithka) | 876 | Windows, macOS, Linux, Android, iOS | Отдельный клиент для телефонов, планшетов и компьютеров, есть в основных магазинах приложений. |
-| [TMPlayer](https://github.com/dracu-lah/TMPlayer) | 300 | Android, Other | TMPlayer is a free, open source, unofficial Telegram media player that plays the videos in your own Telegram chats on Android TV, Fire TV, Android phones, Windows, macOS and Linux, while they are still downloading. |
+| [TMPlayer](https://github.com/dracu-lah/TMPlayer) | 303 | Android, Other | TMPlayer is a free, open source, unofficial Telegram media player that plays the videos in your own Telegram chats on Android TV, Fire TV, Android phones, Windows, macOS and Linux, while they are still downloading. |
 | [gramx](https://github.com/daveragos/gramx) | 74 | Android, iOS | Your Telegram channels as one timeline. An Android client built on TDLib. |
 | [Novagram](https://github.com/confeden/Novagram) | 56 | Windows, Android | Форк Telegram для Windows и Android с упором на приватность устройства · Privacy-focused Telegram fork: PIN-encrypted local data, duress PIN + decoy mode, self-destructing messages, screenshot blocking, DNS-over-HTTPS, metadata stripping. |
 | [VoidGram](https://github.com/neosay-dev/VoidGram) ⚠️ | 28 | iOS, Android, Windows, macOS, Linux | VoidGram — an unofficial Telegram client for iOS, based on AyuGram: enhanced privacy controls, customization, and message history on iPhone. Currently under development |
@@ -260,9 +260,9 @@
 | [telegram-amiga](https://github.com/kaffeine1/telegram-amiga) | 19 | Other | Cross-platform Telegram client for AmigaOS 3.x, MorphOS, AmigaOS 4 and AROS |
 | [TelegramTv](https://github.com/solomonBoltin/TelegramTv) | 15 | Other | TelegramTv, an Android TV client written in Kotlin and Jetpack Compose that provides a Netflix-like app experience for content navigation. |
 | [harlgram](https://github.com/GaryChangCN/harlgram) | 15 | Other | 鸿蒙 HarmonyOS NEXT 原生 Telegram 第三方客户端，基于 ArkUI + TDLib，开源，持续开发中。An open-source native Telegram client for HarmonyOS NEXT. |
+| [VitaPlane](https://github.com/ing156/VitaPlane) | 14 | Other | Telegram Client for PS Vita |
 | [FlipTelegram](https://github.com/jblanked/FlipTelegram) | 14 | Other | Flipper Zero Telegram Client |
 | [Pebblegram](https://github.com/TomBolger/Pebblegram) | 13 | Other | A pebble Telegram client |
-| [VitaPlane](https://github.com/ing156/VitaPlane) | 13 | Other | Telegram Client for PS Vita |
 | [J2MEgram](https://github.com/smbdsbrain/J2MEgram) | 12 | Other | Experimental, unofficial Telegram client for Java ME feature phones — runs directly on the handset, with no relay server. |
 | [Symbigram](https://github.com/Symnok/Symbigram) | 11 | Other | Telegram client for Symbian S^3-Anna-Belle |
 
@@ -270,9 +270,9 @@
 
 | Название | Звёзды | Платформы | Описание |
 |---|--:|---|---|
-| [Telegram-Media-Downloader](https://github.com/Neet-Nestor/Telegram-Media-Downloader) ⚠️ | 7131 | Web | Скрипт для Telegram Web, который скачивает фото и видео даже там, где это запрещено. |
+| [Telegram-Media-Downloader](https://github.com/Neet-Nestor/Telegram-Media-Downloader) ⚠️ | 7139 | Web | Скрипт для Telegram Web, который скачивает фото и видео даже там, где это запрещено. |
 | [TMoe](https://github.com/cinit/TMoe) | 1426 | Android | Модуль Xposed для нескольких сторонних клиентов, настраивается прямо в приложении. |
-| [Re-Telegram](https://github.com/Nep-Timeline/Re-Telegram) ⚠️ | 668 | Android | Модуль Xposed: сохраняет удалённые сообщения, убирает рекламу, скрывает истории. |
+| [Re-Telegram](https://github.com/Nep-Timeline/Re-Telegram) ⚠️ | 669 | Android | Модуль Xposed: сохраняет удалённые сообщения, убирает рекламу, скрывает истории. |
 | [Killergram](https://github.com/shatyuka/Killergram) ⚠️ | 594 | Android | Модуль Xposed: убирает рекламные сообщения и разрешает сохранять из защищённых чатов. |
 | [TGStickerProvider](https://github.com/std-microblock/TGStickerProvider) | 466 | Android | A Xposed/LSPosed plugin to dump stickers from Telegram. Almost all 3rd-party telegram clients are supported. |
 | [HushTelegram](https://github.com/SysAdminDoc/HushTelegram) ⚠️ | 246 | Android | Патчи для официального приложения: без рекламы и предложений Premium, скрытые истории, сохранение удалённых. |
@@ -288,10 +288,10 @@
 | [telegram-ad-filter](https://github.com/VChet/telegram-ad-filter) | 18 | Web | Hide sponsored messages on https://web.telegram.org/k |
 | [Re-Telegram-CherryFork](https://github.com/hxreborn/Re-Telegram-CherryFork) ⚠️ | 16 | Android | A community-maintained fork of the popular ReTelegram Xposed module, adding back compatibility with CherryGram. |
 | [TGExtra](https://github.com/Aj3radi/TGExtra) ⚠️ | 16 | iOS | A Telegram iOS Tweak |
+| [Telegram-No-Force-Update](https://github.com/iosrxwy/Telegram-No-Force-Update) | 16 | iOS | Telegram 屏蔽更新：屏蔽 Telegram iOS 端强制升级检测的越狱插件（仅用于测试模型能力，推荐升级最新版 Telegram） |
 | [KillergramNeo](https://github.com/AetherMagee/KillergramNeo) ⚠️ | 15 | Android | Make Telegram usable again! |
 | [nagramxf-enhancements](https://github.com/ztszts777/nagramxf-enhancements) | 14 | Android | An enhancement suite for NagramXF, with media tools, chat improvements, and AyuGram filter integration. |
-| [Telegram-No-Force-Update](https://github.com/iosrxwy/Telegram-No-Force-Update) | 14 | iOS | Telegram 屏蔽更新：屏蔽 Telegram iOS 端强制升级检测的越狱插件（仅用于测试模型能力，推荐升级最新版 Telegram） |
-| [TeleVipX](https://github.com/fzer0x/TeleVipX) ⚠️ | 12 | Android | A TeleVip fork with no tracking and additional features. |
+| [TeleVipX](https://github.com/fzer0x/TeleVipX) ⚠️ | 13 | Android | A TeleVip fork with no tracking and additional features. |
 | [TG-Liquid-Glass](https://github.com/YuanhaoBei/TG-Liquid-Glass) | 8 | Android | 提升telegram的液态玻璃质感的lsp模块 LSPosed module: iOS-style liquid glass UI for Google Play Telegram |
 | [blackgram](https://github.com/KunoiSayami/blackgram) | 5 | Android | This Xposed module help you hide your telegram phone number anywhere (local). |
 
@@ -308,7 +308,7 @@
 | [KillEx](https://t.me/exteraPluginsSup/820) | 336 | KillEx - Скрой бывшую навсегда Локально прячет выбранные Telegram-профили: не открывает профиль, ссылки, username-поиск и… |
 | [Xiaomi Fastboot ROM fetcher](https://t.me/exteraPluginsSup/212) | 284 | Отправляет ссылку на скачивание прошивки для Xiaomi |
 | [Voice Changer (Rust DSP)](https://t.me/exteraPluginsSup/802) | 203 | Изменяй голос в голосовых сообщениях с моментальной обработкой, используя нативный Rust DSP. Поддерживает создание кастомных… |
-| [exitFy V2](https://t.me/exteraPluginsSup/1048) | 201 | exitFy — стабильное и быстрое соединение где бы вы ни были. Рабочие звонки, готовые бесплатные серверы или ваши собственные… |
+| [exitFy V2](https://t.me/exteraPluginsSup/1048) | 202 | exitFy — стабильное и быстрое соединение где бы вы ни были. Рабочие звонки, готовые бесплатные серверы или ваши собственные… |
 | [Discord RPC](https://t.me/exteraPluginsSup/573) | 199 | Показывает вашу активность из Discord (игры, музыку, стримы, видео) прямо в описании профиля Telegram. WebSocket в реальном… |
 | [Mikoto's Diary](https://t.me/exteraPluginsSup/345) | 163 | Адаптация визуальной новвелы 2013 года внутри exteraGram |
 | [OzonSearch](https://t.me/exteraPluginsSup/967) | 139 | Поиск товаров на Ozon прямо в экстере! Команда: .ozon |
@@ -393,7 +393,7 @@
 
 | Название | Реакции | Описание |
 |---|--:|---|
-| [exitFy V2](https://t.me/exteraPluginsSup/1048) | 201 | exitFy — стабильное и быстрое соединение где бы вы ни были. Рабочие звонки, готовые бесплатные серверы или ваши собственные… |
+| [exitFy V2](https://t.me/exteraPluginsSup/1048) | 202 | exitFy — стабильное и быстрое соединение где бы вы ни были. Рабочие звонки, готовые бесплатные серверы или ваши собственные… |
 | [re:extera v2](https://t.me/exteraPluginsSup/398) ⚠️ | 185 | Плагин с режимом призрака, сохранением удалённых и измененных сообщений |
 | [Kangel Plugins Manager](https://t.me/exteraPluginsSup/407) | 136 | Плагин , представляющий легкое управление ваши плагинами включая автообновления , установки плагинов из репозитория и т.д |
 | [Protect Filter](https://t.me/exteraPluginsSup/924) | 123 | Автоматическая блокировка новых диалогов по ключевым словам, например, угрозы/спам |
@@ -463,10 +463,10 @@
 
 | Название | Звёзды | Описание |
 |---|--:|---|
-| [Ultroid](https://github.com/TeamUltroid/Ultroid) ⚠️ | 2997 | Плагины и музыка в голосовых и видеозвонках. Основан на Telethon. |
-| [catuserbot](https://github.com/TgCatUB/catuserbot) ⚠️ | 1562 | Простой юзербот на Telethon. |
+| [Ultroid](https://github.com/TeamUltroid/Ultroid) ⚠️ | 2998 | Плагины и музыка в голосовых и видеозвонках. Основан на Telethon. |
+| [catuserbot](https://github.com/TgCatUB/catuserbot) ⚠️ | 1563 | Простой юзербот на Telethon. |
 | [PagerMaid-Pyro](https://github.com/TeamPGM/PagerMaid-Pyro) ⚠️ | 815 | Набор инструментов для чатов со своей коллекцией плагинов, документация на китайском. |
-| [TeleBox](https://github.com/TeleBoxOrg/TeleBox) ⚠️ | 507 | Написан на TypeScript, внутри есть магазин плагинов и обновление на ходу. |
+| [TeleBox](https://github.com/TeleBoxOrg/TeleBox) ⚠️ | 506 | Написан на TypeScript, внутри есть магазин плагинов и обновление на ходу. |
 | [Dragon-Userbot](https://github.com/Dragon-Userbot/Dragon-Userbot) ⚠️ | 376 | Легко устанавливается, работает на библиотеке Pyrogram. |
 | [Telegram-Paperplane](https://github.com/RaphielGang/Telegram-Paperplane) ⚠️ | 325 | The Paperplane userbot project - a Telegram userbot helping to improve your Telegram experience. https://t.me/tgpaperplane |
 | [userbot](https://github.com/athphane/userbot) ⚠️ | 190 | Telegram Userbot built with Pyrogram |
@@ -505,7 +505,7 @@
 
 | Название | Звёзды | Платформы | Описание |
 |---|--:|---|---|
-| [Telegram-FOSS](https://github.com/Telegram-FOSS-Team/Telegram-FOSS) | 3329 | Android | Официальное приложение без закрытых компонентов Google. Не обновляется с 2024 года, более свежая замена: Mercurygram. |
+| [Telegram-FOSS](https://github.com/Telegram-FOSS-Team/Telegram-FOSS) | 3330 | Android | Официальное приложение без закрытых компонентов Google. Не обновляется с 2024 года, более свежая замена: Mercurygram. |
 | [NagramX](https://github.com/risin42/NagramX) | 2162 | Android | Вариант Nagram с дополнительными функциями. Автор закрыл проект в 2026 году, активный форк: NagramXF. |
 | [Telegram-Anti-Revoke](https://github.com/SpriteOvO/Telegram-Anti-Revoke) ⚠️ | 1481 | Windows | Сохранял удалённые сообщения в Telegram Desktop на Windows. Больше не поддерживается. |
 | [X-tra-Telegram](https://github.com/Prince-Mendiratta/X-tra-Telegram) ⚠️ | 1101 |  | A powerful pluggable userbot on telegram! |
@@ -517,7 +517,7 @@
 | [Cutegram](https://github.com/Aseman-Land/Cutegram) | 380 | Windows, macOS, Linux | Cutegram is a telegram client by Aseman Land. It's forked from sigram. |
 | [ncTelegram](https://github.com/Nanoseb/ncTelegram) | 316 | macOS, Linux | A ncurse Telegram client developed in Python |
 | [OwlGram](https://github.com/OwlGramDev/OwlGram) | 291 | Android | Неофициальный клиент для Android, в архиве с 2023 года. |
-| [Man-Userbot](https://github.com/mrismanaziz/Man-Userbot) ⚠️ | 249 |  | This is UserBot Telegram with many cool modules. Written in Python with Telethon and Py-Tgcalls. |
+| [Man-Userbot](https://github.com/mrismanaziz/Man-Userbot) ⚠️ | 250 |  | This is UserBot Telegram with many cool modules. Written in Python with Telethon and Py-Tgcalls. |
 | [Telegram for Windows Phone](https://github.com/evgeny-nadymov/telegram-wp) | 246 | Other | Telegram Messenger for Windows Phone |
 | [Telewatch](https://github.com/gohj99/Telewatch) | 235 | Other | ‎Telegram for Android watch & wearos |
 | [Catogram](https://github.com/Catogram/Catogram) | 229 | Android | Experimental telegram client based on official Android sources |
